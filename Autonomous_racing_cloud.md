@@ -51,7 +51,7 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 
 2.	Na seção Filtros à esquerda, verifique se o tipo de carga de trabalho é Processamento de Transações ou Tudo para que você possa exibir a listagem do banco de dados depois de criá-lo.
 
-3.	Na lista suspensa Compartimento, selecione seu compartimento.  AutonomousRace
+3.	Na lista suspensa Compartimento, selecione seu compartimento.  _AutonomousRace_
 
 4.	Clique em Criar Banco de Dados Autônomo.
 
