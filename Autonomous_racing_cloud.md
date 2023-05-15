@@ -221,6 +221,296 @@ o	During registration, Oracle Data Safe also discovers audit trails on your targ
 
 
 
+FINAL LAP 3 (TEST YOUR SKILLS WITH AUDIT)
+
+Audit Database Activity
+
+Introduction
+In Oracle Data Safe, you can provision audit policies on your target databases and collect audit data into the Oracle Data Safe repository. There are basic, administrator, user, Oracle pre-defined, and custom audit policies, as well as audit policies designed to help your organization meet 
+
+compliance standards. When you register a target database, Oracle Data Safe automatically creates an audit profile, audit policy, and audit trails relevant for the target database.
+Start by reviewing the global settings in Oracle Data Safe. Then, review the audit profile, audit trail(s), and audit policy that are automatically created for your target database. Start audit data collection on your target database and provision a few audit policies. Analyze the audit events, view reports, create a custom audit report, and download the custom audit report as a PDF.
+Estimated Lab Time: 20 minutes
+Objectives
+In this lab, you will:
+•	Review the global settings for Oracle Data Safe
+•	Review the audit profile for your target database
+•	Review the audit policy for your target database
+•	Review the audit trail(s) for your target database
+•	View the quantity of audit records available on your target database for the discovered audit trail(s)
+•	Start audit data collection
+•	Review the Activity Auditing dashboard
+•	Provision audit policies on your target database
+•	Analyze the audit events for your target database
+•	View the All Activity report
+•	Create a custom audit report
+•	Generate and download a custom audit report as a PDF
+•	View the Audit Report History
+•	Schedule your custom audit report
+Task 1: Review the global settings for Oracle Data Safe
+1.	Access the Overview page for Oracle Data Safe by clicking Data Safe in the breadcrumb at the top of the page.
+2.	Under Data Safe, click Settings.
+3.	Review the global settings.
+o	Each regional Oracle Data Safe service in a tenancy has global settings for paid usage, online retention period, and archive retention period.
+o	Global settings are applied to all target databases unless their audit profiles override them.
+o	By default, paid usage is enabled for all target databases, the online retention period is set to the maximum value of 12 months, and the archive retention period is set to the minimum value of 0 months. Note that you cannot enable paid usage for a free trial account.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/3dd93807-df90-466e-8db6-0ce738385e90)
+
+
+Task 2: Review the audit profile for your target database
+1.	In the breadcrumb, click Data Safe.
+2.	Under Security Center on the left, click Activity Auditing.
+3.	Under Related Resources, click Audit Profiles.
+4.	From the Compartment drop-down list under List Scope, make sure your compartment is selected.
+5.	On the right, review the audit profile information about your target database, and then click your target database name to view more detail.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/504aed53-d988-43c7-a8ba-3bd462549adb)
+
+6.	Review the details in the audit profile.
+o	There are default settings for paid usage, online retention period, and offline retention period.
+o	All initial audit profile settings for your target database are inherited from the global settings for Oracle Data Safe, but you can modify them here as needed.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/560cc932-778e-48c6-b167-0cb486c5881f)
+
+
+Task 3: Review the audit trail(s) for your target database
+1.	In the breadcrumb at the top of the page, click Activity Auditing.
+2.	On the left under Related Resources, click Audit Trails.
+3.	Under List Scope on the left, make sure your compartment is selected.
+4.	Under Filters on the left, select your target database.
+5.	On the right, review the audit trail(s) for your target database. Oracle Data Safe discovers one audit trail for an Autonomous Database called UNIFIED_AUDIT_TRAIL.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/d4e7178f-67c3-481f-a0c0-959bf99028aa)
+
+
+6.	Click your target database name for one of the audit trails and review the information on the Audit Trail Details page. This is where you can manage audit data collection for the audit trail. Notice that the audit trail is currently inactive.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/204d17fd-3b5e-4294-8dfa-92ff0374cf74)
+
+Task 4: Review the audit policy for your target database
+1.	In the breadcrumb at the top of the page, click Activity Auditing.
+2.	Under Related Resources, click Audit Policies.
+3.	From the Compartment drop-down list on the left, make sure your compartment is selected.
+4.	From the Target Databases drop-down list on the left, select your target database.
+5.	On the right, review the information provided for your target database's audit policy. Notice that only the Additional Policies category has policies enabled, which is indicated by a green circle with a check mark. These are Oracle pre-defined policies that are enabled by default on an Autonomous Transaction Processing database.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/29c61190-8cc9-4ef2-afcf-82bf4fdf14b3)
+
+
+6.	Click your target database name to view more detail on the Audit Policy Details page. Scroll down and review the list of audit policies available for your target database.
+o	A grey circle means the audit policy is not yet provisioned on the target database. A green circle means the audit policy is provisioned.
+o	You can choose to provision and enable any number of audit policies on your target database and set filters on users and roles.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/30c18ca7-ceea-42f9-9621-3d339fc4db28)
+
+Task 5: View the quantity of audit records available on your target database for the discovered audit trail(s)
+1.	In the breadcrumb at the top of the page, click Activity Auditing.
+2.	On the left under Related Resources, click Audit Profiles.
+3.	From the Compartment drop-down list on the left, make sure your compartment is selected.
+4.	From the Target Databases drop-down list on the left, select your target database.
+5.	On the right, click the name of your target database.
+6.	Scroll down to the Compute Audit Volume section, and click Available on Target Database.
+The Compute Available Volume dialog box is displayed.
+7.	For the start date, click the calendar widget and select the current date at 00:00 UTC. You select the current date because your target database is brand new.
+8.	From the Trail Locations drop-down list, select UNIFIED_AUDIT_TRAIL.
+9.	Click Compute and wait for Oracle Data Safe to calculate the available audit volume.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/415ed111-d603-4dc7-a076-1d6255393951)
+
+10.	In the Available in Target Database column, view the number of audit records for the UNIFIED_AUDIT_TRAIL.
+o	In our case, the number of records in the UNIFIED_AUDIT_TRAIL is small because your target database has just been provisioned. For an older target database, however, there are probably a large number of audit records.
+o	Oracle Data Safe splits up the numbers by month. These values help you to decide on a start date for the Oracle Data Safe audit trail.
+o	Don't worry if the number of audit records on your system is different than what is shown below.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/fe160fcf-8e51-4115-8760-721b4b2072db)
+
+Task 6: Start audit data collection
+1.	In the breadcrumb at the top of the page, click Activity Auditing.
+2.	On the left under Related Resources, click Audit Trails.
+3.	From the Compartment drop-down list on the left, make sure your compartment is selected.
+4.	From the Target Databases drop-down list on the left, select your target database.
+5.	On the right, click the name of your target database for the UNIFIED_AUDIT_TRAIL.
+The Audit Trail Details page is displayed.
+6.	Click Start.
+A Start Audit Trail: UNIFIED_AUDIT_TRAIL dialog box is displayed.
+7.	Configure a start date based on the data in the Compute Audit Volume region of the audit profile that you viewed in task 5 (step 10). For example, if you have one month listed (Feb 2023), you can set the start date to the beginning of January.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/5ec3a024-5c1e-4888-ac11-ffe76d6a0173)
+
+8.	Click Start. Wait for the Collection State to change from STARTING to COLLECTING and then to IDLE. It takes about one minute.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/5cbe7b0e-5e58-4f80-8c08-eebe1e0aadcd)
+
+Task 7: Review the Activity Auditing dashboard
+1.	In the breadcrumb at the top of the page, click Activity Auditing.
+By default, the Activity Auditing dashboard shows you a summary of audit events for the last one week for all target databases in the form of charts and tables. On the left under List Scope and Filters, you can filter by compartment, time period, and target database.
+2.	From the Compartments drop-down list on the left, make sure your compartment is selected.
+3.	From the Target Databases drop-down list on the left, select your target database. The dashboard is automatically updated to include audit event statistics for only your target database.
+4.	Review the charts.
+o	The Failed Login Activity chart shows you the number of failed logins on your target database for the last one week. You may or may not have any failed logins, depending on how you have interacted in Database Actions so far.
+o	The Admin Activity chart shows you the number of database schema changes, logins, audit setting changes, and entitlement changes on your target database for the last one week.
+o	The All Activity chart shows you the total count of audit events on your target database for the specified time period.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/560d723c-d069-4dbf-9dc9-a6bb9249e6e4)
+
+5.	On the Events Summary tab, review the statistics for audit event categories.
+Statistics include the number of target databases that have an audit event in each event category and the total number of events per category. Because you are viewing statistics for your target database only, the Target Databases column shows ones.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/6b561cf5-ea54-41cf-83cf-2467b58d0d3a)
+
+
+6.	Click the Target Summary tab and review the various audit event counts per target database.
+Audit events include the number of login failures, schema changes, entitlement changes, audit settings changes, all activity (all audit events), Database Vault violations, and Database Vault policy changes.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/5c4192ea-a667-4932-9088-ae3b43a2b9c3)
+
+
+Task 8: Provision audit policies
+1.	Under Related Resources, click Audit Policies.
+2.	From the Compartment drop-down list on the left, make sure your compartment is selected.
+3.	From the Target Databases drop-down list on the left, select your target database.
+4.	On the right, click the name of your target database.
+5.	Notice that the following custom audit policies are provisioned on your target database, but not yet enabled:
+o	APP_USER_NOT_APP_SERVER
+o	ADB_OPERATOR_AUDIT
+o	EMPSEARCH_SELECT_USAGE_BY_PETE
+o	EMP_RECORD_CHANGES
+6.	Click Update and Provision.
+The Provision Audit Policies panel is displayed.
+7.	Select Exclude Data Safe user activity.
+8.	Under Basic Auditing, select Database Schema Changes and Critical Database Activity.
+9.	Under Admin Activity Auditing, select Admin User Activity.
+10.	Under Custom Policies, select APP_USER_NOT_APP_SERVER.
+11.	Click Update and Provision to provision the selected policies on your target database.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/562a7728-2502-412b-b120-c193c444de6a)
+
+12.	Wait for the provisioning to finish, and then view the updated policy information on the page. Notice that the policies you enabled now have green circles.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/089453cc-4537-45ee-a713-10ba79a48324)
+
+
+Task 9: Analyze the audit events for your target database
+1.	In the breadcrumb at the top of the page, click Activity Auditing.
+2.	From the Target Databases drop-down list on the left, select your target database.
+
+The dashboard is automatically updated to include audit event statistics for your target database. Do you notice any difference in the numbers?The dashboard is automatically updated to include audit event statistics for your target database. Do you notice any difference in the numbers?
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/7b4144b9-0350-4671-9e70-1a117033055b)
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/73c44921-ae4e-4354-9d44-b8742ca0419e)
+
+3.	You notice that there are schema changes. To investigate, on the Events Summary tab, click Schema Changes By Admin to view more detail.
+4.	On the Schema Changes By Admin page, review the following:
+o	The filters set at the top of the page. There are two filters set on Operation Time, setting the time period for the past one week. There is one filter set on Target Id, setting the target database to your database.
+o	The total number of targets, database users, client hosts, CREATE statements, ALTER statements, and DROP statements
+o	The total number of events
+o	The individual audit events
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/2934ad7f-95f6-4f15-97ec-23b7410ebd04)
+
+5.	Click the down arrow at the end of any row in the event table to view more detail about the event. When you click the down arrow, it changes to an up arrow.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/0fa9a4b3-db2d-489b-a32b-eaa1526df80e)
+
+6.	What was the SQL issued?
+
+Answer: Scroll down to the SQL Text line item. Here you can choose to show the SQL or copy it. The SQL issued was as follows:
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/587ed248-fff1-42b0-b78e-dff82ef14ffa)
+
+Task 10: View the All Activity report
+By default, the All Activity report shows audit events for the past one week for all target databases in the selected compartment(s).
+
+1.	Under Related Resources, click Audit Reports. Oracle Data Safe has the following predefined audit reports:
+o	All Activity
+o	Admin Activity
+o	User/Entitlement Changes
+o	Audit Policy Changes
+o	Login Activity
+o	Data Access
+o	Data Modification
+o	Database Schema Changes
+o	Data Safe Activity
+o	Database Vault Activity
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/e2c128f6-6254-498e-9a13-bd544f439834)
+
+2.	Make sure that your compartment is selected. Deselect Include child compartments.
+3.	Click the All Activity report to view it.
+4.	View the filters set in the report.
+o	By default, the report is filtered to show audit events for the past one week for all target databases in the selected compartment(s).
+o	You can create additional filters as needed.
+
+5.	View the totals in the report.
+o	You can click Targets, DB Users, and Client Hosts to view the list of targets, database users, and client hosts respectively.
+o	If you click DMLs, Privilege Changes, DDLs, User/Entitlement Changes, Login Failures, Login Successes, or Total Events, the audit events table is filtered accordingly.
+6.	Scroll down and view the individual audit events.
+7.	To view more detail for a particular audit event, click the down arrow to expand the row and show details for the particular event. For some details, you can copy their values to the clipboard.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/c56a3b67-2c49-4b07-8368-88af080b3e34)
+
+Task 11: Create a custom audit report
+1.	At the top of the All Activity report, add the following two filters. To add a filter, click + Another Filter. When you are done setting the filter parameters, click Apply.
+o	Target = your-target-database-name
+o	Object Owner = HCM1
+2.	Click Manage Columns. In the Manage Columns panel, select Target, DB User, Event, Object, Operation Time, and Unified Audit Policies columns. Click Apply Changes.
+The table displays the selected columns. Also notice that the totals are adjusted too.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/e3f0e3ea-1cdd-4499-aa95-46dcc2fb3ec6)
+
+3.	Click Create Custom Report.
+The Create Custom Report dialog box is displayed.
+4.	Enter the display name All Activity Report on schema: HCM1 in the target your-target-database-name. Enter an optional description. Select your compartment, if needed. Click Create Custom Report and wait for the report to generate.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/e93437f9-2aaf-44c0-b2cd-1b882dc030b3)
+
+5.	In the Create Custom Report dialog box, click the click here link to navigate to your custom report.
+o	If you need to modify your custom report, you can click Save Report to save the changes.
+o	To view your custom report in the future, under Related Resources for Activity Auditing, click Audit Reports. Click the Custom Reports tab, and then click the name of your custom audit report.
+
+Task 12: Generate and download a custom audit report as a PDF
+1.	On the custom audit report page, click Generate Report.
+The Generate Report dialog box is displayed.
+2.	Leave PDF selected.
+3.	Enter the display name All Activity Report on schema: HCM1 in the target your-target-database-name.
+4.	(Optional) Enter a description.
+5.	Make sure your compartment is selected.
+6.	Leave the report start time as is.
+7.	Click Generate Report and wait until the PDF report is generated. A message is displayed stating that report generation is complete.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/735b23f2-884b-4363-98e7-b7f699f35a95)
+
+
+8.	Click the here link to download the report.
+ 9.	If you are prompted to open or save the report, choose to save.
+10.	Close the Generate Report dialog box.
+11.	Open the PDF report and view it.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/e0229734-1129-47ed-9977-31afa0323f08)
+
+Task 13: Finish the Race (Send Email with the Report)
+Race Officer: [marcel.lamarca@oracle.com)
+Subject: {EMPRESA} Autonomous Race
+Attached File or Files : 
+DFReport.pdf (Reporte Generado por DataSafe)
+DManagement.pdf (Pantalla Evidencia de Habilitación de Datamanagement)
+
+DMCapacityManagement.pdf (Pantalla Evidencia Con el Dashboard de Capacity Management)
+
+You are Ready………………!!!!!!!!!!!!!
+
+
+
+
+
+
 
 
 
