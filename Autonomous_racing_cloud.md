@@ -21,6 +21,7 @@ Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Sa
 Tarefa 2: Criar um compartimento
 
 
+
 Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and Access Management (IAM). A partir daqui, nos referimos a esse compartimento como "seu compartimento". Se você tiver um compartimento existente em sua locação que possa usar, poderá ignorar essa tarefa.
 
 1.	No menu de navegação, selecione Identidade e Segurança e, em seguida, Compartimentos. A página Compartimentos no IAM é exibida.
