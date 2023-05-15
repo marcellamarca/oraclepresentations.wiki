@@ -14,6 +14,7 @@ Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Sa
 
 2.	No menu de navegação, selecione Banco de Dados Oracle e, em seguida, Data Safe. A página Visão geral é exibida.
 
+
 3.	Clique em Ativar Segurança de Dados e aguarde alguns minutos para que o serviço seja habilitado. Quando ele está habilitado, uma mensagem de confirmação é exibida no canto superior direito.
 
 Tarefa 2: Criar um compartimento
@@ -213,7 +214,102 @@ Para registrar um banco de dados diferente de um banco de dados ATP para este wo
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/e1779f45-e145-4675-aff2-c2d89159d4ed)
 
 8.	Clique em Avançar.
+
 9.	Na página Revisar e Enviar, revise as informações. Para fazer uma alteração, você pode retornar à  página Selecionar Banco de Dados.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/761d4de0-c0a5-4d33-b5d9-f529084fc412)
+
+10.	Clique em Registrar. A página Progresso do Registro é exibida  brevemente e, em seguida, a página Detalhes do Banco de Dados de Destino é exibida.
+
+11.	Aguarde até que o status do banco de dados de destino se transforme em ACTIVE, o que significa que o banco de dados de destino está totalmente registrado. Em seguida, revise as informações e opções fornecidas na página.
+
+o	Você pode exibir/editar o nome e a descrição do banco de dados de destino.
+o	Você pode exibir o Oracle Cloud Identifier (OCID), quando o banco de dados de destino foi registrado, o nome do compartimento para onde o banco de dados de destino foi registrado, o tipo de banco de dados (Banco de Dados Autônomo) e o protocolo de conexão (TLS). As informações variam dependendo  do tipo de  banco de dados de destino.
+o	Você tem opções para editar os detalhes da conexão (alterar o protocolo de conexão), mover o registro do banco de dados de destino para outro compartimento, cancelar o registro do banco de dados de destino e adicionar tags.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/deb2d4f4-492b-41b4-b810-5f2c7a4f02ee)
+
+
+Tarefa 3: Acessar o Oracle Data Safe e exibir sua lista de bancos de dados de destino registrados
+
+
+1.	Na trilha na parte superior da página, clique em Bancos de Dados de Destino.
+
+2.	Em Escopo da Lista, verifique se o compartimento está selecionado e desmarque Incluir compartimentos filho.  Seu banco de dados de destino registrado está listado à  direita.
+
+o	Um banco de dados de destino com um status ACTIVE significa que ele está atualmente registrado no Oracle Data Safe.
+o	Um banco de dados de destino com um status DELETED significa que ele não está mais registrado no Oracle Data Safe. A listagem é removida 45 dias após o cancelamento do registro do banco de dados de destino.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/ca9bd62b-8e79-4d3c-9c4a-6c5256d36b09)
+
+
+Tarefa 4: Explorar a Central de Segurança
+
+
+1.	Na trilha na parte superior da página, clique em Data Safe.
+A página Visão geral é exibida.
+
+2.	Em Central de Segurança à esquerda, clique em Painel e revise o painel. Role para baixo para ver todos os gráficos. Verifique se o compartimento está selecionado em Escopo da lista. Opcionalmente, você pode desmarcar Incluir compartimentos filho para que os dados no painel reflitam apenas os bancos de dados de destino em seu compartimento.
+
+o	Na Central de Segurança, você pode acessar todos os recursos do Oracle Data Safe, incluindo o painel, a Avaliação de Segurança, a Avaliação do Usuário, a Descoberta de Dados, o Mascaramento de Dados, a Auditoria de Atividades e os Alertas.
+o	Quando você registra um banco de dados de destino, o Oracle Data Safe cria automaticamente uma avaliação de segurança e uma avaliação do usuário para você. É por isso que os gráficos Avaliação de Segurança, Avaliação do Usuário, Uso de Recursos e Resumo de Operações no painel já têm dados.
+o	Durante o registro, o Oracle Data Safe também detecta trilhas de auditoria no banco de dados de destino. É por isso que o gráfico Trilhas de auditoria  no painel mostra uma trilha de auditoria com o status Em transição para seu banco de dados autônomo. Posteriormente, você inicia essa trilha de auditoria para coletar dados de auditoria no Oracle Data Safe.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/1b501ac8-9f95-408d-b7ac-564c5fc3a7fc)
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/10718fa8-ed5b-4afd-9106-e7c6fbacd942)
+
+
+FINAL LAP 3 (TESTE SUAS HABILIDADES COM AUDIT)
+
+
+Auditar a atividade do banco de dados
+
+Introdução
+No Oracle Data Safe, você pode provisionar políticas de auditoria em seus bancos de dados de destino e coletar dados de auditoria no repositório do Oracle Data Safe. Há políticas de auditoria básicas, de administrador, de usuário, pré-definidas e personalizadas da Oracle, bem como políticas de auditoria projetadas para ajudar sua organização a atender aos padrões de conformidade. Quando você registra um banco de dados de destino, o Oracle Data Safe cria automaticamente um perfil de auditoria, uma política de auditoria e trilhas de auditoria relevantes para o banco de dados de destino.
+
+Comece revisando as configurações globais no Oracle Data Safe. Em seguida, revise o perfil de auditoria, a(s) faixa(s) de auditoria e a política de auditoria que são criadas automaticamente para o banco de dados de destino. Inicie a coleta de dados de auditoria no banco de dados de destino e provisione algumas políticas de auditoria. Analise os eventos de auditoria, exiba relatórios, crie um relatório de auditoria personalizado e baixe o relatório de auditoria personalizado como um PDF.
+Tempo estimado de laboratório: 20 minutos
+Objetivos
+
+Neste laboratório, você irá:
+
+•	Revise as configurações globais do Oracle Data Safe
+•	Revisar o perfil de auditoria do banco de dados de destino
+•	Revise a política de auditoria do banco de dados de destino
+•	Revise a(s) pista(s) de auditoria do banco de dados de destino
+•	Exibir a quantidade de registros de auditoria disponíveis no banco de dados de destino para a(s) pista(s) de auditoria descoberta(s)
+•	Iniciar coleta de dados  de auditoria
+•	Revise o  painel Auditoria de atividades
+•	Provisionar políticas de auditoria no banco de dados de destino
+•	Analisar os eventos de auditoria do banco de dados de destino
+•	Exibir o relatório Todas as  atividades
+•	Criar um  relatório de auditoria personalizado
+•	Gerar e baixar um relatório de auditoria personalizado como PDF
+•	Exibir o histórico do relatório de auditoria 
+•	Agende seu relatório de auditoria personalizado
+
+Tarefa 1: Revisar as configurações globais do Oracle Data Safe
+
+1.	Acesse a página Visão geral do Oracle Data Safe  clicando em Data Safe na  trilha na parte superior da página.
+
+2.	Em Data Safe, clique em Configurações.
+
+3.	 Revise as configurações globais.
+
+o	Cada serviço regional do Oracle Data Safe em uma locação tem configurações globais para uso pago, período de retenção on-line e período de retenção de arquivamento.
+o	As configurações globais são aplicadas a todos os bancos de dados de destino, a menos que seus perfis de auditoria os substituam.
+o	Por padrão, o uso pago é habilitado para todos os bancos de dados de destino, o período de retenção online é definido como o valor máximo de 12 meses e o período de retenção de arquivamento é definido como o valor mínimo de 0 meses. Observe que você não pode habilitar o uso pago para uma conta de avaliação gratuita.
+
+
+
+
+
+
+
+
 
 
 
