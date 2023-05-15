@@ -17,6 +17,7 @@ Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Sa
 
 3.	Clique em Ativar Segurança de Dados e aguarde alguns minutos para que o serviço seja habilitado. Quando ele está habilitado, uma mensagem de confirmação é exibida no canto superior direito.
 
+
 Tarefa 2: Criar um compartimento
 
 
@@ -38,6 +39,7 @@ Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and 
 Tarefa 3: Provisionar um banco de dados Autonomous - ATP
 
 Crie um banco de dados ATP (Processamento Autônomo de Transações) em seu compartimento. Antes de prosseguir, certifique-se de que você tenha cota suficiente em sua locação para criar um Banco de Dados Autônomo (Sempre Livre).
+
 Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou está usando um ambiente fornecido pela Oracle, você pode ignorar essa tarefa.
 
 
@@ -51,22 +53,35 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 
 5.	Na página Criar Banco de Dados Autônomo, forneça informações básicas para seu banco de dados:
 
-o	Compartimento - Autonomo usRace
+o	Compartimento - AutonomousRace
+
 o	Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.
+
 o	Nome do banco de dados - Insira um nome de banco de dados. É importante usar apenas letras e números, começando com uma letra. O comprimento máximo é de 14 caracteres. Não há suporte para sublinhados.
+
 o	Tipo de carga de trabalho - Selecione Processamento de transações.  **
+
 o	Tipo de implantação - Deixe a opção Infraestrutura compartilhada selecionada.  **
+
 o	Sempre Livre - Selecione esta opção movendo o controle deslizante para a direita.  **
+
 o	Versão do banco de dados - Deixe 19c selecionado.  **
+
 o	Contagem de OCPU - Você obtém 1 OCPU.  **
+
 o	Armazenamento - Você obtém 0,02 TB de armazenamento.  **
+
 o	Senha e Confirmar Senha -  Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").
+
 o	OCPU Autoscaling: Desmarque
 o	Storage Autoscaling: Desmarque
 o	Tipo de acesso - Deixe o acesso seguro de qualquer lugar selecionado.  **
 o	Tipo de Licença - Deixar Licença incluída selecionada.
 6.	Clique em Criar Banco de Dados Autônomo. A página Detalhes do Banco de Dados Autônomo é exibida.
-7.	Aguarde alguns minutos para que sua instância de banco de dados seja provisionada. A página de detalhes do Banco de Dados Autônomo é exibida. Aguarde até que AVAILABLE seja exibido abaixo do ícone ATP grande.
+7.	Aguarde alguns minutos para que sua instância de banco de dados seja provisionada. A página de detalhes do Banco de Dados Autônomo é exibida. 
+
+Aguarde até que AVAILABLE seja exibido abaixo do ícone ATP grande.
+
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/c69aef41-0710-43c0-872e-2687d66da219)
 
@@ -78,10 +93,12 @@ As Ações de Banco de Dados fornecem uma maneira de executar comandos SQL no ba
 
 
 1.	Na parte superior da página de detalhes do Banco de Dados Autônomo, clique em Ações do Banco de Dados. Uma nova guia do navegador é aberta chamada Oracle Database Actions with Database Actions | Barra inicial exibida na parte superior da página.
+
 o	Se esta página não for exibida, verifique se as janelas pop-up são permitidas no navegador.
 o	Mantenha esta aba aberta durante todo o workshop. Se a sessão expirar, você sempre poderá entrar novamente.
 
 2.	Se você for solicitado a entrar no banco de dados de destino, entre como o usuário ADMIN.
+
 o	Se um administrador de locação forneceu um Banco de Dados Autônomo, obtenha a senha do administrador de locação.
 o	Se você estiver usando um ambiente fornecido pela Oracle, digite a senha ADMIN que lhe foi fornecida.
 
@@ -90,14 +107,17 @@ o	Se você estiver usando um ambiente fornecido pela Oracle, digite a senha ADMI
 4.	Feche as caixas de diálogo de aviso e ajuda.
 
 5.	Revise a interface. Aqui estão as maneiras de usar as Ações de Banco de Dados durante o workshop:
+
 o	No painel Navegador à esquerda, selecione tabelas do esquema HCM1 no banco de dados de destino.
 o	Na planilha à direita, você executa comandos e scripts SQL.
 o	Nas guias Resultado da Consulta e Saída do Script na parte inferior da página, você revisa os resultados da consulta e a saída gerada a partir da execução de scripts. 
+
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/1e554cdc-d947-4d33-8384-b2cbd7ee18d8)
 
 
 Tarefa 5: Carregar dados de exemplo no banco de dados
+
 
 Como usuário ADMIN no banco de dados, execute o script SQL load-data-safe-sample-data_admin.sql para carregar dados de exemplo no banco de dados  . Esse script cria várias tabelas com dados de exemplo que você pode usar 
 
@@ -110,13 +130,15 @@ para praticar com os recursos do Oracle Data Safe. Ele também gera atividade de
 selecione null como "End of script" de dual;
 
 3.	Na barra de ferramentas, clique no botão Executar script  e aguarde até que o script termine de ser executado. Não se preocupe se vir algumas mensagens de erro no  separador Saída de Script. Eles são esperados na primeira vez que você executar o script.
-o	O script leva alguns minutos para ser executado.
+
+o O script leva alguns minutos para ser executado.
 o	No canto inferior esquerdo, a roda dentada pode permanecer parada por cerca de um minuto e, em seguida, gira à medida que o script é processado. A saída do script é exibida após a conclusão da execução do script.
 o	O script termina com a mensagem END OF SCRIPT.
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/dd9e6323-dbc0-401f-8ed1-3516d58b6bbd)
 
 4.	Para garantir que os dados de exemplo sejam carregados com êxito, no final da saída do script, examine a contagem de linhas para cada tabela no esquema HCM1.  As contagens devem ser as seguintes:
+
 o	PAÍSES - 25 linhas
 o	DEPARTAMENTOS - 27 linhas
 o	FUNCIONÁRIOS - 107 fileiras
@@ -127,7 +149,9 @@ o	LOCAIS - 23 linhas
 o	REGIÕES - 4 linhas
 o	SUPPLEMENTAL_DATA - 149 linhas
 
-Se os resultados forem diferentes dos especificados acima, execute novamente o  script [load-data-safe-sample-data_admin.sql](https://objectstorage.us-ashburn-1.oraclecloud.com/p/VEKec7t0mGwBkJX92Jn0nMptuXIlEpJ5XJA-A6C9PymRgY2LhKbjWqHeB5rVBbaV/n/c4u04/b/livelabsfiles/o/data-management-library-files/load-data-safe-sample-data_admin.sql).
+Se os resultados forem diferentes dos especificados acima, execute novamente o  script [load-data-safe-sample-data_admin.sql]
+
+(https://objectstorage.us-ashburn-1.oraclecloud.com/p/VEKec7t0mGwBkJX92Jn0nMptuXIlEpJ5XJA-A6C9PymRgY2LhKbjWqHeB5rVBbaV/n/c4u04/b/livelabsfiles/o/data-management-library-files/load-data-safe-sample-data_admin.sql).
 
 5.	Ações de Atualizar Banco de Dados: atualize a página do navegador e verifique se o esquema HCM1 está listado na primeira lista suspensa no  painel Navegador.
 
@@ -135,6 +159,8 @@ Se os resultados forem diferentes dos especificados acima, execute novamente o  
 
 
 LAP 2 (CADASTRE SEU BANCO DE DADOS)
+
+
 
 Registrar um banco de dados autônomo com o Oracle Data Safe
 
@@ -147,6 +173,7 @@ Comece explorando as opções para registrar bancos de dados de destino e, em se
 Tempo estimado de laboratório: 10 minutos
 
 Objectivos
+
 Neste laboratório, você irá:
 •	Explore  as opções de  registro do banco de dados de destino
 •	Registre seu banco de dados com o Oracle Data Safe usando o assistente
@@ -164,6 +191,7 @@ Suposições
 
 •	Por favor, ignore as datas para os dados. As capturas de tela são feitas em vários momentos e podem diferir entre laboratórios e dentro de laboratórios.
 Recolher todas as tarefas
+
 Tarefa 1: Explorar as opções de registro do banco de dados de destino
 Você tem três opções para registrar um Banco de Dados Autônomo em Infraestrutura Compartilhada com acesso seguro de qualquer lugar:
 •	Use o link Registrar na  página Detalhes do Banco de Dados Autônomo (método de um clique sem interação).
