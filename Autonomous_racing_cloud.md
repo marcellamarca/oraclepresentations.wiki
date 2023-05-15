@@ -18,6 +18,7 @@ Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Sa
 3.	Clique em Ativar Segurança de Dados e aguarde alguns minutos para que o serviço seja habilitado. Quando ele está habilitado, uma mensagem de confirmação é exibida no canto superior direito.
 
 
+
 Tarefa 2: Criar um compartimento
 
 
@@ -39,6 +40,8 @@ Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and 
 
 Tarefa 3: Provisionar um banco de dados Autonomous - ATP
 
+
+
 Crie um banco de dados ATP (Processamento Autônomo de Transações) em seu compartimento. Antes de prosseguir, certifique-se de que você tenha cota suficiente em sua locação para criar um Banco de Dados Autônomo (Sempre Livre).
 
 Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou está usando um ambiente fornecido pela Oracle, você pode ignorar essa tarefa.
@@ -55,23 +58,14 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 5.	Na página Criar Banco de Dados Autônomo, forneça informações básicas para seu banco de dados:
 
 o	Compartimento - AutonomousRace
-
 o	Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.
-
 o	Nome do banco de dados - Insira um nome de banco de dados. É importante usar apenas letras e números, começando com uma letra. O comprimento máximo é de 14 caracteres. Não há suporte para sublinhados.
-
 o	Tipo de carga de trabalho - Selecione Processamento de transações.  **
-
 o	Tipo de implantação - Deixe a opção Infraestrutura compartilhada selecionada.  **
-
 o	Sempre Livre - Selecione esta opção movendo o controle deslizante para a direita.  **
-
 o	Versão do banco de dados - Deixe 19c selecionado.  **
-
 o	Contagem de OCPU - Você obtém 1 OCPU.  **
-
 o	Armazenamento - Você obtém 0,02 TB de armazenamento.  **
-
 o	Senha e Confirmar Senha -  Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").
 
 o	OCPU Autoscaling: Desmarque
