@@ -303,6 +303,367 @@ o	Cada serviço regional do Oracle Data Safe em uma locação tem configuraçõe
 o	As configurações globais são aplicadas a todos os bancos de dados de destino, a menos que seus perfis de auditoria os substituam.
 o	Por padrão, o uso pago é habilitado para todos os bancos de dados de destino, o período de retenção online é definido como o valor máximo de 12 meses e o período de retenção de arquivamento é definido como o valor mínimo de 0 meses. Observe que você não pode habilitar o uso pago para uma conta de avaliação gratuita.
 
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/f85a368b-ec39-41f2-bb1d-e2ec5bfa20ae)
+
+
+Tarefa 2: Revisar o perfil de auditoria do banco de dados de destino
+
+
+1.	Na trilha de navegação, clique em Data Safe.
+
+2.	Em Central de Segurança à esquerda, clique em Auditoria de Atividade.
+
+3.	Em Recursos Relacionados, clique em Perfis de Auditoria.
+
+4.	Na  lista suspensa Compartimento, em Escopo da Lista, verifique se o compartimento está selecionado.
+
+5.	À direita, revise as informações do perfil de auditoria sobre o banco de dados de destino e clique no nome do banco de dados de destino para exibir mais detalhes.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/605b01ef-162b-4b28-a008-bfb158f28cd3)
+
+
+6.	Revise os detalhes no perfil de auditoria.
+o	Há configurações padrão para uso pago, período de retenção online e período de retenção offline.
+o	Todas as configurações iniciais do perfil de auditoria do banco de dados de destino são herdadas das configurações globais do Oracle Data Safe, mas você pode modificá-las aqui conforme necessário.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/881db2db-5b70-41ad-889a-ab7e825ae694)
+
+Tarefa 3: Revisar a(s) pista(s) de auditoria do banco de dados de destino
+
+
+1.	Na trilha na parte superior da página, clique em Auditoria de Atividades.
+
+2.	À esquerda, em Recursos Relacionados, clique em Trilhas de Auditoria.
+
+3.	Em Escopo da Lista à esquerda, verifique se o compartimento está selecionado.
+
+4.	Em Filtros à esquerda, selecione o banco de dados de destino.
+
+5.	À direita, revise a(s) pista(s) de auditoria do banco de dados de destino. O Oracle Data Safe detecta uma trilha de auditoria para um banco de dados autônomo chamado UNIFIED_AUDIT_TRAIL.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/1662fcc9-6cda-47a4-b0b5-67f3d90272fc)
+
+
+6.	Clique no nome do banco de dados de destino para uma das trilhas de auditoria e revise as informações na página Detalhes da Trilha de Auditoria. É aqui que você pode gerenciar a coleta de dados de auditoria para a trilha de auditoria. Observe que a trilha de  auditoria está inativa no momento.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/38713820-5b2d-4c20-aace-f7f730a86bf6)
+
+
+6.	Clique no nome do banco de dados de destino para exibir mais detalhes na página Detalhes da Política de Auditoria. Role para baixo e revise a lista de políticas de auditoria disponíveis para o banco de dados de destino.
+
+o	Um círculo cinza significa que a política de auditoria ainda não está provisionada no banco de dados de destino. Um  círculo verde significa que a política de auditoria é provisionada.
+o	Você pode optar por provisionar e habilitar qualquer número de políticas de auditoria no banco de dados de destino e definir filtros em usuários e funções.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/e54bdda7-f787-4747-a47c-ae276a78a70b)
+
+
+Tarefa 5: Exibir a quantidade de registros de auditoria disponíveis no banco de dados de destino para a(s) pista(s) de auditoria descoberta(s)
+
+
+1.	Na trilha na parte superior da página, clique em Auditoria de Atividades.
+
+2.	À esquerda, em Recursos Relacionados, clique em Perfis de Auditoria.
+
+3.	Na  lista suspensa Compartimento à esquerda, verifique se o compartimento está selecionado.
+ 
+4.	Na lista suspensa Bancos de Dados de Destino à esquerda, selecione o banco de dados de destino.
+
+5.	À direita, clique no nome do banco de dados de destino.
+
+6.	Role para baixo até a seção Volume de Auditoria de Computação e clique em Disponível no Banco de Dados de Destino. A caixa de diálogo Computar Volume Disponível é exibida.
+
+7.	Para a data de início, clique no widget de calendário e selecione a data atual às 00:00 UTC. Selecione a data atual porque o banco de dados de destino é novo.
+
+8.	Na lista suspensa Locais da trilha, selecione UNIFIED_AUDIT_TRAIL.
+
+9.	Clique em Computar e aguarde até que o Oracle Data Safe calcule o volume de auditoria disponível.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/7434c98a-dcfd-4490-8f72-525d127bb36f)
+
+10.	Na coluna Disponível no Banco de Dados de Destino, exiba o número de registros de auditoria do UNIFIED_AUDIT_TRAIL.
+
+o	No nosso caso, o número de registros no UNIFIED_AUDIT_TRAIL é pequeno porque o banco de dados de destino acabou de ser provisionado. Para um banco de dados de destino mais antigo, no entanto, provavelmente há um grande número de registros de auditoria.
+o	O Oracle Data Safe divide os números por mês. Esses valores ajudam você a decidir sobre uma data de início para a trilha de auditoria do Oracle Data Safe.
+o	Não se preocupe se o número de registros de auditoria em seu sistema for diferente do mostrado abaixo.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/61e33c26-7044-45a8-a46d-58bfce6248a6)
+
+
+Tarefa 6: Iniciar a coleta de dados  de auditoria
+
+
+1.	Na trilha na parte superior da página, clique em Auditoria de Atividades.
+
+2.	À esquerda, em Recursos Relacionados, clique em Trilhas de Auditoria.
+
+3.	Na  lista suspensa Compartimento à esquerda, verifique se o compartimento está selecionado.
+ 
+4.	Na lista suspensa Bancos de Dados de Destino à esquerda, selecione o banco de dados de destino.
+
+5.	À direita, clique no nome do banco de dados de destino do UNIFIED_AUDIT_TRAIL. A página Detalhes da Trilha de Auditoria é exibida.
+
+6.	Clique em Iniciar. Uma caixa de diálogo Iniciar Trilha de Auditoria: UNIFIED_AUDIT_TRAIL é exibida.
+
+7.	Configure uma data de início com base nos dados na região Volume de Auditoria de Computação do perfil de auditoria exibido na tarefa 5 (etapa 10). Por exemplo, se você tiver um mês listado (fevereiro de 2023), poderá definir a data de início para o início de janeiro.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/fff4abd8-a6e2-41d3-a68a-2631fbb7010e)
+
+8.	Clique em Iniciar. Aguarde até que o Estado da Coleção mude de STARTING para COLLECTING e, em seguida, para IDLE.   Demora  cerca de um minuto.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/17fc35ca-5bd9-4f4f-bd14-28661fff52d9)
+
+
+
+Tarefa 7: Revisar o painel Auditoria de atividades
+
+
+1.	Na trilha na parte superior da página, clique em Auditoria de Atividades.Por padrão, o painel Auditoria de Atividades mostra um resumo dos eventos de auditoria da última semana para todos os bancos de dados de destino na forma de gráficos e tabelas. À esquerda, em Listar Escopo  e Filtros, você pode filtrar por compartimento, período de tempo e banco de dados de destino.
+
+2.	Na  lista suspensa Compartimentos à esquerda, verifique se o compartimento está selecionado. 
+
+3.	Na lista suspensa Bancos de Dados de Destino à esquerda, selecione o banco de dados de destino. O painel é atualizado automaticamente para incluir estatísticas de eventos de auditoria apenas para o banco de dados de destino.
+
+4.	 Revise os gráficos.
+
+o	O gráfico Atividade de Login com Falha mostra o número de logons com falha no banco de dados de destino na última semana. Você pode ou não ter nenhum logon com falha, dependendo de como você interagiu em Ações de Banco de Dados até agora.
+o	O gráfico Atividade do administrador mostra o número de alterações de esquema de banco de dados  , logons, alterações de configuração de auditoria e alterações de direitos no banco de dados de destino na última semana.
+o	O gráfico Todas as atividades mostra a contagem total de eventos de auditoria no banco de dados de destino para o período de tempo especificado
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/78d0a5b6-fbe9-4385-9ad6-2b7e33faf5ba)
+
+
+5.	Na guia Resumo de Eventos, revise as estatísticas das categorias de eventos de auditoria.
+As estatísticas incluem o número de bancos de dados de destino que têm um evento de auditoria em cada categoria de evento e o número total de eventos por categoria. Como você está exibindo estatísticas somente para o banco de dados de destino, a coluna Bancos de Dados de Destino mostra essas estatísticas.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/52d09334-1a0f-4325-9540-6f6459bb3fe2)
+
+
+6.	Clique na guia Resumo de Destino e revise as várias contagens de eventos de auditoria por banco de dados de destino.
+Os eventos de auditoria incluem o número de falhas de login, alterações de esquema, alterações de direitos, alterações de configurações de auditoria, todas as atividades (todos os eventos de auditoria), violações do Cofre de Banco de Dados e alterações de política do Cofre de Banco de Dados.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/520ed015-3d8b-46e7-bc01-42d83bdf5523)
+
+
+Tarefa 8: Provisionar políticas de auditoria
+
+
+1.	Em Recursos Relacionados, clique em Políticas de Auditoria.
+
+2.	Na  lista suspensa Compartimento à esquerda, verifique se o compartimento está selecionado. 
+
+3.	Na lista suspensa Bancos de Dados de Destino à esquerda, selecione o banco de dados de destino.
+
+4.	À direita, clique no nome do banco de dados de destino.
+
+5.	Observe que as seguintes diretivas de auditoria personalizadas são provisionadas no banco de dados de destino, mas ainda não estão habilitadas:
+o	APP_USER_NOT_APP_SERVER
+o	ADB_OPERATOR_AUDIT
+o	EMPSEARCH_SELECT_USAGE_BY_PETE
+o	EMP_RECORD_CHANGES
+
+6.	Clique em Atualizar e provisionar. O painel Provisionar políticas de auditoria é exibido.
+
+7.	Selecione Excluir atividade do usuário do Data Safe.
+
+8.	Em Auditoria Básica, selecione  Alterações de Esquema de Banco de Dados  e Atividade Crítica de Banco de Dados.
+
+9.	Em Auditoria de Atividades Administrativas, selecione Atividade do Usuário Administrador.
+
+10.	Em Políticas Personalizadas, selecione APP_USER_NOT_APP_SERVER.
+
+11.	Clique em Atualizar e Provisionar para provisionar as políticas selecionadas no banco de dados de destino.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/175b2fa4-80d0-4d18-a5f2-86d06da8b3df)
+
+12.	Aguarde a conclusão do provisionamento e exiba as informações de política atualizadas na página. Observe que as políticas habilitadas agora têm círculos verdes.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/cc0da957-98d8-4a2e-aa09-527e308fe46f)
+
+
+Tarefa 9: Analisar os eventos de auditoria do banco de dados de destino
+
+
+1.	Na trilha na parte superior da página, clique em Auditoria de Atividades.
+
+2.	Na lista suspensa Bancos de Dados de Destino à esquerda, selecione o banco de dados de destino.
+
+O painel é atualizado automaticamente para incluir estatísticas de eventos de auditoria para o banco de dados de destino.  Percebe  alguma diferença nos  números?
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/c1f864c4-bca0-43d7-9e44-aef85e605a86)
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/36b9c6ae-1111-4a94-afa5-f7db4830d8a3)
+
+
+3.	Você percebe que há alterações de esquema. Para investigar, na guia Resumo de Eventos, clique em Alterações de esquema por administrador para ver mais detalhes.
+
+4.	Na página Alterações de esquema por administrador, examine o seguinte:
+
+o	Os filtros definidos na parte superior da página. Há dois filtros definidos em Tempo de Operação, definindo o período de tempo da última semana. Há um filtro definido na ID de destino, definindo o banco de dados de destino para seu banco de dados.
+o	O número total de destinos, usuários de banco de dados, hosts de cliente, instruções CREATE,  instruções ALTER e instruções DROP 
+o	O número total  de eventos
+o	Os  eventos de auditoria individuais 
+
+5.	Clique na seta para baixo no final de qualquer linha na tabela de eventos para ver mais detalhes sobre o evento. Quando você clica na seta para baixo, ela muda para uma seta para cima.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/2934e38a-2271-483d-b245-6f54d0a67450)
+
+6.	O que foi emitido pelo SQL?
+
+Resposta: Role para baixo até o item de linha Texto SQL. Aqui você pode optar por mostrar o SQL ou copiá-lo. O SQL emitido foi o seguinte:
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/f882b7b3-1d0c-426d-a362-f6b1a2f8024b)
+
+
+Tarefa 10: Exibir o relatório Todas as atividades
+
+
+Por padrão, o relatório Todas as atividades mostra eventos de auditoria da última semana para todos os bancos de dados de destino no(s) compartimento(s) selecionado(s).
+
+
+1.	Em Recursos Relacionados, clique em Relatórios de Auditoria. O Oracle Data Safe possui os seguintes relatórios de auditoria predefinidos:
+
+o	Todas as atividades
+o	 Atividade Administrativa
+o	 Alterações de usuário/direitos
+o	 Alterações na política de auditoria
+o	 Atividade de Login
+o	Acesso aos dados
+o	Modificação de dados
+o	 Alterações no esquema do banco de dados
+o	 Atividade segura de dados
+o	 Atividade do Database Vault
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/62494a19-5d75-44ba-90f3-20b8bc0d5a1f)
+
+
+2.	Certifique-se de que o compartimento está selecionado. Desmarque Incluir compartimentos filho.
+
+3.	Clique no relatório Todas as atividades para exibi-lo.
+
+4.	Exiba os filtros definidos no relatório.
+o	Por padrão, o relatório é filtrado para mostrar eventos de auditoria da última semana para todos os bancos de dados de destino no(s) compartimento(s) selecionado(s).
+o	Você pode criar filtros adicionais conforme necessário.
+
+5.	Veja os totais no relatório.
+
+o	Você pode clicar em Destinos, Usuários de Banco de Dados e Hosts de Cliente para exibir a lista de destinos, usuários de banco de dados e hosts de cliente, respectivamente.   
+o	Se você clicar em DMLs, Alterações de privilégio, DDLs, Alterações de usuário/direito, Falhas de login, Êxitos de logon ou  Total de eventos     , a tabela de eventos de auditoria será filtrada adequadamente. 
+
+6.	Role para baixo e exiba os eventos de auditoria individuais.
+
+7.	Para exibir mais detalhes de um evento de auditoria específico, clique na seta para baixo para expandir a linha e mostrar detalhes do evento específico. Para obter alguns detalhes, você pode copiar seus valores para a área de transferência.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/7929fb4b-3b04-4267-a266-7d13bcd12d62)
+
+
+Tarefa 11: Criar um relatório de auditoria personalizado
+
+
+1.	Na parte superior do relatório Todas as atividades, adicione os dois filtros a seguir. Para adicionar um filtro, clique em + Outro Filtro. Quando terminar de definir os parâmetros de filtro, clique em Aplicar.
+o	 Destino = seu-nome-do-banco de dados de destino
+o	 Proprietário do objeto  = HCM1
+
+2.	Clique em Gerenciar colunas. No  painel Gerenciar colunas,  selecione as colunas Destino, Usuário do banco de dados, Evento, Objeto, Tempo de operação e Políticas de auditoria unificadas.   Clique em Aplicar alterações.
+
+A tabela exibe as colunas selecionadas. Observe também que os totais também são ajustados.
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/a777c6c5-e8cc-40b2-a4f4-09838dd9d1e0)
+
+
+3.	Clique em Criar Relatório Personalizado. A caixa de diálogo Criar Relatório Personalizado é exibida.
+
+4.	Digite o nome de exibição All Activity Report no esquema: HCM1 no destino your-target-database-name. Insira uma descrição opcional. Selecione seu compartimento, se necessário. Clique em Criar Relatório Personalizado e aguarde até que o relatório seja gerado.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/60bff7de-f0e5-4f48-8d60-953c0e8363b9)
+
+5.	Na  caixa de diálogo Criar Relatório Personalizado, clique no link clique aqui para navegar até o relatório personalizado.
+o	Se você precisar modificar seu relatório personalizado, clique em Salvar Relatório para salvar as alterações.
+o	Para exibir seu relatório personalizado no futuro, em Recursos Relacionados para Auditoria de Atividades, clique em Relatórios de Auditoria. 
+
+Clique na  guia Relatórios Personalizados e clique no nome do relatório de auditoria personalizado.
+
+
+
+Tarefa 12: Gerar e baixar um relatório de auditoria personalizado como PDF
+
+
+1.	Na página do relatório de auditoria personalizado, clique em Gerar Relatório. A caixa de diálogo Gerar Relatório é exibida.
+
+2.	Deixe o PDF selecionado.
+
+3.	Digite o nome de exibição All Activity Report no esquema: HCM1 no destino your-target-database-name.
+
+4.	(Opcional)  Insira uma descrição.
+
+5.	Certifique-se de que o compartimento está selecionado.
+
+6.	Deixe a hora de início do relatório como está.
+
+7.	Clique em Gerar relatório  e aguarde até que o relatório PDF seja gerado. Uma mensagem é exibida informando que a geração do relatório está concluída.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/4b72195a-0c1e-4cda-970a-7c2e81d250ae)
+
+
+8.	Clique no link aqui para baixar o relatório.
+
+9.	Se você for solicitado a abrir ou salvar o relatório, escolha salvar.
+
+10.	Feche a  caixa de diálogo Gerar Relatório.
+
+11.	Abra o relatório PDF e visualize-o.
+
+
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/770dde27-8f8c-45e1-b057-5dac9dd4b7c9)
+
+
+12.	Para fechar o relatório PDF, feche a guia do navegador.
+
+Tarefa 13: Terminar a Corrida (Enviar E-mail com o Relatório)
+
+
+Oficial de Corrida: [marcelo.m.santos@oracle.com](mailto:marcelo.m.santos@oracle.com)
+
+Subject: {EMPRESA} Corrida Autônoma
+
+Arquivo ou arquivos anexados :
+
+DFReport.pdf (Relatório gerado pelo DataSafe)
+DManagement.pdf (Tela Datamanagement Enablement Evidence)
+DMCapacityManagement.pdf (tela de evidência com  o painel de  gerenciamento de capacidade)
+
+Você está pronto..................!!!!!!!!!!!!!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
