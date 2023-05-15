@@ -1,5 +1,6 @@
 AUTONOMOUS  DATASAFE  RACE ( 3 LAPS)
 
+![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/0a1a008a-37ef-4a06-a493-71caf6f09b79)
 
 LAP 1 (PREPARE YOUR ENVIRONMENT)
 
