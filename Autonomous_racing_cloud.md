@@ -58,22 +58,40 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 5.	Na página Criar Banco de Dados Autônomo, forneça informações básicas para seu banco de dados:
 
 o	Compartimento - AutonomousRace
+
 o	Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.
+
 o	Nome do banco de dados - Insira um nome de banco de dados. É importante usar apenas letras e números, começando com uma letra. O comprimento máximo é de 14 caracteres. Não há suporte para sublinhados.
+
 o	Tipo de carga de trabalho - Selecione Processamento de transações.  **
+
 o	Tipo de implantação - Deixe a opção Infraestrutura compartilhada selecionada.  **
+
 o	Sempre Livre - Selecione esta opção movendo o controle deslizante para a direita.  **
+
 o	Versão do banco de dados - Deixe 19c selecionado.  **
+
 o	Contagem de OCPU - Você obtém 1 OCPU.  **
+
 o	Armazenamento - Você obtém 0,02 TB de armazenamento.  **
-o	Senha e Confirmar Senha -  Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").
+
+o	Senha e Confirmar Senha -  
+
+Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").
+
 
 o	OCPU Autoscaling: Desmarque
+
 o	Storage Autoscaling: Desmarque
-o	Tipo de acesso - Deixe o acesso seguro de qualquer lugar selecionado.  **
+
+o	Tipo de acesso - Deixe o acesso seguro de qualquer lugar selecionado. 
+ 
 o	Tipo de Licença - Deixar Licença incluída selecionada.
+
 6.	Clique em Criar Banco de Dados Autônomo. A página Detalhes do Banco de Dados Autônomo é exibida.
+
 7.	Aguarde alguns minutos para que sua instância de banco de dados seja provisionada. A página de detalhes do Banco de Dados Autônomo é exibida. 
+
 
 Aguarde até que AVAILABLE seja exibido abaixo do ícone ATP grande.
 
