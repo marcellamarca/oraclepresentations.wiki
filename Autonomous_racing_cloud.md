@@ -1,9 +1,9 @@
-AUTONOMOUS DATABASE SAFE ( 3 VOLTAS)
+### AUTONOMOUS DATABASE SAFE ###  
 
 
-LAP 1 (PREPARE SEU AMBIENTE)
+_LAP 1 (PREPARE SEU AMBIENTE)_
 
-Tarefa 1: Habilite o Oracle Data Safe em uma região do seu Tenancy
+_Tarefa 1: Habilite o Oracle Data Safe em uma região do seu Tenancy_
 
 
 Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Safe já estiver habilitado na região desejada de sua locação ou se você estiver trabalhando em um ambiente fornecido pela Oracle, você poderá ignorar essa tarefa.
