@@ -20,12 +20,7 @@ Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Sa
 
 
 
-
 _Tarefa 2: Criar um compartimento_
-
-
-
-
 
 
 
@@ -45,13 +40,7 @@ Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and 
 
 
 
-
-
 _Tarefa 3: Provisionar um banco de dados Autonomous - ATP_
-
-
-
-
 
 
 Crie um banco de dados ATP (Processamento Autônomo de Transações) em seu compartimento. Antes de prosseguir, certifique-se de que você tenha cota suficiente em sua locação para criar um Banco de Dados Autônomo (Sempre Livre).
@@ -220,13 +209,13 @@ Objectivos
 
 Neste laboratório, você irá:
 
-      • Explore  as opções de  registro do banco de dados de destino
+``      • Explore  as opções de  registro do banco de dados de destino``
 
-      • Registre seu banco de dados com o Oracle Data Safe usando o assistente
+      ``• Registre seu banco de dados com o Oracle Data Safe usando o assistente``
 
-      • Acesse o Oracle Data Safe e visualize sua lista de bancos de dados de destino registrados
+      ``• Acesse o Oracle Data Safe e visualize sua lista de bancos de dados de destino registrados``
 
-      • Explore a Central de Segurança
+      ``• Explore a Central de Segurança``
 
 Pré-requisitos
 
