@@ -228,9 +228,9 @@ Este laboratório pressupõe que você tenha:
 
 Suposições
 
-     • Seus valores de dados provavelmente são diferentes daqueles mostrados nas capturas de tela.
+• Seus valores de dados provavelmente são diferentes daqueles mostrados nas capturas de tela.
 
-     • Por favor, ignore as datas para os dados. As capturas de tela são feitas em vários momentos e podem diferir entre laboratórios e dentro de laboratórios.
+• Por favor, ignore as datas para os dados. As capturas de tela são feitas em vários momentos e podem diferir entre laboratórios e dentro de laboratórios.
 Recolher todas as tarefas
 
 
