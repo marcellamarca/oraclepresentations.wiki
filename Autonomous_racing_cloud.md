@@ -109,15 +109,15 @@ As Ações de Banco de Dados fornecem uma maneira de executar comandos SQL no ba
 
 1.  Na parte superior da página de detalhes do Banco de Dados Autônomo, clique em Ações do Banco de Dados. Uma nova guia do navegador é aberta chamada Oracle Database Actions with Database Actions | Barra inicial exibida na parte superior da página.
 
-    ` • Se esta página não for exibida, verifique se as janelas pop-up são permitidas no navegador.`
+     • Se esta página não for exibida, verifique se as janelas pop-up são permitidas no navegador.
 
-     `• Mantenha esta aba aberta durante todo o workshop. Se a sessão expirar, você sempre poderá entrar novamente.`
+     • Mantenha esta aba aberta durante todo o workshop. Se a sessão expirar, você sempre poderá entrar novamente.
 
 2.  Se você for solicitado a entrar no banco de dados de destino, entre como o usuário ADMIN.
 
-   `  • Se um administrador de locação forneceu um Banco de Dados Autônomo, obtenha a senha do administrador de locação.`
+     • Se um administrador de locação forneceu um Banco de Dados Autônomo, obtenha a senha do administrador de locação.
 
-     `• Se você estiver usando um ambiente fornecido pela Oracle, digite a senha ADMIN que lhe foi fornecida.`
+     • Se você estiver usando um ambiente fornecido pela Oracle, digite a senha ADMIN que lhe foi fornecida.
 
 3.  Na seção Desenvolvimento, clique em SQL.
 
@@ -125,11 +125,11 @@ As Ações de Banco de Dados fornecem uma maneira de executar comandos SQL no ba
 
 5.  Revise a interface. Aqui estão as maneiras de usar as Ações de Banco de Dados durante o workshop:
 
-`     • No painel Navegador à esquerda, selecione tabelas do esquema HCM1 no banco de dados de destino.`
+     • No painel Navegador à esquerda, selecione tabelas do esquema HCM1 no banco de dados de destino.
 
-     `• Na planilha à direita, você executa comandos e scripts SQL.`
+     • Na planilha à direita, você executa comandos e scripts SQL.
 
-     `• Nas guias Resultado da Consulta e Saída do Script na parte inferior da página, você revisa os resultados da consulta e a saída gerada a partir da execução de scripts. `
+     • Nas guias Resultado da Consulta e Saída do Script na parte inferior da página, você revisa os resultados da consulta e a saída gerada a partir da execução de scripts. 
 
 
 
@@ -154,9 +154,11 @@ selecione null como "End of script" de dual;
 
 3.  Na barra de ferramentas, clique no botão Executar script  e aguarde até que o script termine de ser executado. Não se preocupe se vir algumas mensagens de erro no  separador Saída de Script. Eles são esperados na primeira vez que você executar o script.
 
-`     • O script leva alguns minutos para ser executado.`
-     `•	No canto inferior esquerdo, a roda dentada pode permanecer parada por cerca de um minuto e, em seguida, gira à medida que o script é processado. A saída do script é exibida após a conclusão da execução do script.`
-     `• O script termina com a mensagem END OF SCRIPT.`
+     • O script leva alguns minutos para ser executado.
+
+     •	No canto inferior esquerdo, a roda dentada pode permanecer parada por cerca de um minuto e, em seguida, gira à medida que o script é processado. A saída do script é exibida após a conclusão da execução do script.
+
+     • O script termina com a mensagem END OF SCRIPT.
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/dd9e6323-dbc0-401f-8ed1-3516d58b6bbd)
@@ -164,15 +166,15 @@ selecione null como "End of script" de dual;
 
 4.  Para garantir que os dados de exemplo sejam carregados com êxito, no final da saída do script, examine a contagem de linhas para cada tabela no esquema HCM1.  As contagens devem ser as seguintes:
 
-`     • PAÍSES - 25 linhas`
-     `• DEPARTAMENTOS - 27 linhas`
-     `• FUNCIONÁRIOS - 107 fileiras`
-     `• EMP_EXTENDED - 107 linhas`
-     `• JOBS - 19 linhas`
-     `• JOB_HISTORY - 10 linhas`
-     `• LOCAIS - 23 linhas`
-     `• REGIÕES - 4 linhas`
-     `• SUPPLEMENTAL_DATA - 149 linhas`
+      • PAÍSES - 25 linhas
+      • DEPARTAMENTOS - 27 linhas
+      • FUNCIONÁRIOS - 107 fileiras
+      • EMP_EXTENDED - 107 linhas
+      • JOBS - 19 linhas
+      • JOB_HISTORY - 10 linhas
+      • LOCAIS - 23 linhas
+      • REGIÕES - 4 linhas
+      • SUPPLEMENTAL_DATA - 149 linhas`
 
 Se os resultados forem diferentes dos especificados acima, execute novamente o  script [load-data-safe-sample-data_admin.sql]
 
@@ -206,13 +208,13 @@ Objectivos
 
 Neste laboratório, você irá:
 
-`     • Explore  as opções de  registro do banco de dados de destino`
+      • Explore  as opções de  registro do banco de dados de destino
 
-     `• Registre seu banco de dados com o Oracle Data Safe usando o assistente`
+      • Registre seu banco de dados com o Oracle Data Safe usando o assistente
 
-     `• Acesse o Oracle Data Safe e visualize sua lista de bancos de dados de destino registrados`
+      • Acesse o Oracle Data Safe e visualize sua lista de bancos de dados de destino registrados
 
-     `• Explore a Central de Segurança`
+      • Explore a Central de Segurança
 
 Pré-requisitos
 
@@ -238,11 +240,11 @@ _T_arefa 1: Explorar as opções de registro do banco de dados de destino._ _
 
 Você tem três opções para registrar um Banco de Dados Autônomo em Infraestrutura Compartilhada com acesso seguro de qualquer lugar:
 
-   `  • Use o link Registrar na  página Detalhes do Banco de Dados Autônomo (método de um clique sem interação).`
+      • Use o link Registrar na  página Detalhes do Banco de Dados Autônomo (método de um clique sem interação).
 
-     `• Use o assistente Bancos de Dados Autônomos na página Visão geral do serviço Oracle Data Safe (método guiado com opções de personalização).`
+      • Use o assistente Bancos de Dados Autônomos na página Visão geral do serviço Oracle Data Safe (método guiado com opções de personalização).
 
-     `• Registre manualmente seu banco de dados de destino na página Destinos Registrados (método avançado sem orientação).`
+      • Registre manualmente seu banco de dados de destino na página Destinos Registrados (método avançado sem orientação).
 
 
 1.  Retornar ao banco de dados autônomo |  Guia do navegador Oracle Cloud Infrastructure. Você parou pela última vez na  página de detalhes do Banco de Dados Autônomo.
@@ -257,15 +259,15 @@ Se você navegou para fora desta página: No menu de navegação, selecione Banc
 
 3.  No menu de navegação, selecione Banco de Dados Oracle e, em seguida, Data Safe. A  página Visão geral é exibida. Nesta página, há assistentes para registrar os seguintes tipos de bancos de dados. Para um Banco de Dados Autônomo em Infraestrutura Compartilhada com acesso seguro de qualquer lugar, use o assistente de Bancos de Dados Autônomos.
 
-`     • Bancos de Dados Autônomos`
+      • Bancos de Dados Autônomos
 
-     `• Bancos de dados Oracle Cloud`
+      • Bancos de dados Oracle Cloud
 
-     `• Bancos de dados locais  Oracle`
+      • Bancos de dados locais  Oracle
 
-     `• Bancos de dados Oracle  em computação`
+      • Bancos de dados Oracle  em computação
 
-     `• Bancos de dados Oracle Cloud@Customer`
+      • Bancos de dados Oracle Cloud@Customer
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/96cc4296-819e-4400-85d9-5f689cdde47a)
@@ -321,11 +323,11 @@ Para registrar um banco de dados diferente de um banco de dados ATP para este wo
 
 11.  Aguarde até que o status do banco de dados de destino se transforme em ACTIVE, o que significa que o banco de dados de destino está totalmente registrado. Em seguida, revise as informações e opções fornecidas na página.
 
-     `• Você pode exibir/editar o nome e a descrição do banco de dados de destino.`
+      • Você pode exibir/editar o nome e a descrição do banco de dados de destino.
 
-     `• Você pode exibir o Oracle Cloud Identifier (OCID), quando o banco de dados de destino foi registrado, o nome do compartimento para onde o banco de dados de destino foi registrado, o tipo de banco de dados (Banco de Dados Autônomo) e o protocolo de conexão (TLS). As informações variam dependendo  do tipo de  banco de dados de destino.`
+      • Você pode exibir o Oracle Cloud Identifier (OCID), quando o banco de dados de destino foi registrado, o nome do compartimento para onde o banco de dados de destino foi registrado, o tipo de banco de dados (Banco de Dados Autônomo) e o protocolo de conexão (TLS). As informações variam dependendo  do tipo de  banco de dados de destino.
 
-     `• Você tem opções para editar os detalhes da conexão (alterar o protocolo de conexão), mover o registro do banco de dados de destino para outro compartimento, cancelar o registro do banco de dados de destino e adicionar tags.`
+     • Você tem opções para editar os detalhes da conexão (alterar o protocolo de conexão), mover o registro do banco de dados de destino para outro compartimento, cancelar o registro do banco de dados de destino e adicionar tags.
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/deb2d4f4-492b-41b4-b810-5f2c7a4f02ee)
@@ -354,7 +356,7 @@ _Tarefa 4: Explorar a Central de Segurança_
 
 2.  Em Central de Segurança à esquerda, clique em Painel e revise o painel. Role para baixo para ver todos os gráficos. Verifique se o compartimento está selecionado em Escopo da lista. Opcionalmente, você pode desmarcar Incluir compartimentos filho para que os dados no painel reflitam apenas os bancos de dados de destino em seu compartimento.
 
-`     • Na Central de Segurança, você pode acessar todos os recursos do Oracle Data Safe, incluindo o painel, a Avaliação de Segurança, a Avaliação do Usuário, a Descoberta de Dados, o Mascaramento de Dados, a Auditoria de Atividades e os Alertas.`
+     • Na Central de Segurança, você pode acessar todos os recursos do Oracle Data Safe, incluindo o painel, a Avaliação de Segurança, a Avaliação do Usuário, a Descoberta de Dados, o Mascaramento de Dados, a Auditoria de Atividades e os Alertas.`
 
      `• Quando você registra um banco de dados de destino, o Oracle Data Safe cria automaticamente uma avaliação de segurança e uma avaliação do usuário para você. É por isso que os gráficos Avaliação de Segurança, Avaliação do Usuário, Uso de Recursos e Resumo de Operações no painel já têm dados.`
 
