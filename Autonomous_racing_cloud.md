@@ -241,11 +241,11 @@ _T_arefa 1: Explorar as opções de registro do banco de dados de destino._ _
 
 Você tem três opções para registrar um Banco de Dados Autônomo em Infraestrutura Compartilhada com acesso seguro de qualquer lugar:
 
-      • Use o link Registrar na  página Detalhes do Banco de Dados Autônomo (método de um clique sem interação).
+• Use o link Registrar na  página Detalhes do Banco de Dados Autônomo (método de um clique sem interação).
 
-      • Use o assistente Bancos de Dados Autônomos na página Visão geral do serviço Oracle Data Safe (método guiado com opções de personalização).
+• Use o assistente Bancos de Dados Autônomos na página Visão geral do serviço Oracle Data Safe (método guiado com opções de personalização).
 
-      • Registre manualmente seu banco de dados de destino na página Destinos Registrados (método avançado sem orientação).
+• Registre manualmente seu banco de dados de destino na página Destinos Registrados (método avançado sem orientação).
 
 
 1.  Retornar ao banco de dados autônomo |  Guia do navegador Oracle Cloud Infrastructure. Você parou pela última vez na  página de detalhes do Banco de Dados Autônomo.
