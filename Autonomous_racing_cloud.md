@@ -6,6 +6,8 @@ LAP 1 (PREPARE SEU AMBIENTE)
 _Tarefa 1: Habilite o Oracle Data Safe em uma região do seu Tenancy_
 
 
+
+
 Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Safe já estiver habilitado na região desejada de sua locação ou se você estiver trabalhando em um ambiente fornecido pela Oracle, você poderá ignorar essa tarefa.
 
 
@@ -18,7 +20,12 @@ Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Sa
 
 
 
+
 _Tarefa 2: Criar um compartimento_
+
+
+
+
 
 
 
@@ -38,7 +45,12 @@ Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and 
 
 
 
+
+
 _Tarefa 3: Provisionar um banco de dados Autonomous - ATP_
+
+
+
 
 
 
