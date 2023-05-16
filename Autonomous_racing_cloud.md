@@ -57,7 +57,7 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 
 5.  Na página Criar Banco de Dados Autônomo, forneça informações básicas para seu banco de dados:
 
-   • Compartimento - _AutonomousRace_
+     • Compartimento - _AutonomousRace_
 
      • Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.
 
@@ -80,13 +80,13 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").
 
 
-  ` • OCPU Autoscaling: _Desmarque_`
+   • OCPU Autoscaling: _Desmarque_
 
-   `• Storage Autoscaling: _Desmarque_`
+   • Storage Autoscaling: _Desmarque_
 
-   `• Tipo de acesso - _Deixe o acesso seguro de qualquer lugar selecionado_`
+   • Tipo de acesso - _Deixe o acesso seguro de qualquer lugar selecionado_
 
-   `• Tipo de Licença - _Deixar Licença incluída selecionada_.`
+   • Tipo de Licença - _Deixar Licença incluída selecionada_.
 
 
 6.  Clique em Criar Banco de Dados Autônomo. A página Detalhes do Banco de Dados Autônomo é exibida.
