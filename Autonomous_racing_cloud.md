@@ -221,9 +221,9 @@ Pré-requisitos
 
 Este laboratório pressupõe que você tenha:
 
-     • Obteve uma conta Oracle Cloud 
+• Obteve uma conta Oracle Cloud 
 
-     • [Prepare seu ambiente](https://oracle-livelabs.github.io/security/data-safe/workshops/paid/index.html?lab=prepare-environment&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598) para este workshop (consulte Prepare seu ambiente)
+• [Prepare seu ambiente](https://oracle-livelabs.github.io/security/data-safe/workshops/paid/index.html?lab=prepare-environment&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598&customTrackingParam=:ow:lp:cpo::::RC_WWMK211125P00013:llid=598) para este workshop (consulte Prepare seu ambiente)
 
 
 Suposições
