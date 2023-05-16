@@ -209,6 +209,15 @@ Objectivos
 
 Neste laboratório, você irá:
 
+      • Explore  as opções de  registro do banco de dados de destino
+
+      • Registre seu banco de dados com o Oracle Data Safe usando o assistente
+
+      • Acesse o Oracle Data Safe e visualize sua lista de bancos de dados de destino registrados
+
+      • Explore a Central de Segurança
+
+
 
 
 Pré-requisitos
