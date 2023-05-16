@@ -1,7 +1,7 @@
-### AUTONOMOUS DATABASE SAFE ###`  
+### AUTONOMOUS DATABASE SAFE ### 
 
 
-# LAP 1 (PREPARE SEU AMBIENTE)# 
+LAP 1 (PREPARE SEU AMBIENTE)
 
 _Tarefa 1: Habilite o Oracle Data Safe em uma região do seu Tenancy_
 
@@ -164,15 +164,15 @@ selecione null como "End of script" de dual;
 
 4.  Para garantir que os dados de exemplo sejam carregados com êxito, no final da saída do script, examine a contagem de linhas para cada tabela no esquema HCM1.  As contagens devem ser as seguintes:
 
-     • PAÍSES - 25 linhas
-     • DEPARTAMENTOS - 27 linhas
-     • FUNCIONÁRIOS - 107 fileiras
-     • EMP_EXTENDED - 107 linhas
-     • JOBS - 19 linhas
-     • JOB_HISTORY - 10 linhas
-     • LOCAIS - 23 linhas
-     • REGIÕES - 4 linhas
-     • SUPPLEMENTAL_DATA - 149 linhas
+`     • PAÍSES - 25 linhas`
+     `• DEPARTAMENTOS - 27 linhas`
+     `• FUNCIONÁRIOS - 107 fileiras`
+     `• EMP_EXTENDED - 107 linhas`
+     `• JOBS - 19 linhas`
+     `• JOB_HISTORY - 10 linhas`
+     `• LOCAIS - 23 linhas`
+     `• REGIÕES - 4 linhas`
+     `• SUPPLEMENTAL_DATA - 149 linhas`
 
 Se os resultados forem diferentes dos especificados acima, execute novamente o  script [load-data-safe-sample-data_admin.sql]
 
@@ -206,10 +206,13 @@ Objectivos
 
 Neste laboratório, você irá:
 
-     • Explore  as opções de  registro do banco de dados de destino
-     • Registre seu banco de dados com o Oracle Data Safe usando o assistente
-     • Acesse o Oracle Data Safe e visualize sua lista de bancos de dados de destino registrados
-     • Explore a Central de Segurança
+`     • Explore  as opções de  registro do banco de dados de destino`
+
+     `• Registre seu banco de dados com o Oracle Data Safe usando o assistente`
+
+     `• Acesse o Oracle Data Safe e visualize sua lista de bancos de dados de destino registrados`
+
+     `• Explore a Central de Segurança`
 
 Pré-requisitos
 
@@ -235,11 +238,11 @@ _T_arefa 1: Explorar as opções de registro do banco de dados de destino._ _
 
 Você tem três opções para registrar um Banco de Dados Autônomo em Infraestrutura Compartilhada com acesso seguro de qualquer lugar:
 
-     • Use o link Registrar na  página Detalhes do Banco de Dados Autônomo (método de um clique sem interação).
+   `  • Use o link Registrar na  página Detalhes do Banco de Dados Autônomo (método de um clique sem interação).`
 
-     • Use o assistente Bancos de Dados Autônomos na página Visão geral do serviço Oracle Data Safe (método guiado com opções de personalização).
+     `• Use o assistente Bancos de Dados Autônomos na página Visão geral do serviço Oracle Data Safe (método guiado com opções de personalização).`
 
-     • Registre manualmente seu banco de dados de destino na página Destinos Registrados (método avançado sem orientação).
+     `• Registre manualmente seu banco de dados de destino na página Destinos Registrados (método avançado sem orientação).`
 
 
 1.  Retornar ao banco de dados autônomo |  Guia do navegador Oracle Cloud Infrastructure. Você parou pela última vez na  página de detalhes do Banco de Dados Autônomo.
@@ -254,11 +257,15 @@ Se você navegou para fora desta página: No menu de navegação, selecione Banc
 
 3.  No menu de navegação, selecione Banco de Dados Oracle e, em seguida, Data Safe. A  página Visão geral é exibida. Nesta página, há assistentes para registrar os seguintes tipos de bancos de dados. Para um Banco de Dados Autônomo em Infraestrutura Compartilhada com acesso seguro de qualquer lugar, use o assistente de Bancos de Dados Autônomos.
 
-     • Bancos de Dados Autônomos
-     • Bancos de dados Oracle Cloud
-     • Bancos de dados locais  Oracle
-     • Bancos de dados Oracle  em computação
-     • Bancos de dados Oracle Cloud@Customer
+`     • Bancos de Dados Autônomos`
+
+     `• Bancos de dados Oracle Cloud`
+
+     `• Bancos de dados locais  Oracle`
+
+     `• Bancos de dados Oracle  em computação`
+
+     `• Bancos de dados Oracle Cloud@Customer`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/96cc4296-819e-4400-85d9-5f689cdde47a)
@@ -314,11 +321,11 @@ Para registrar um banco de dados diferente de um banco de dados ATP para este wo
 
 11.  Aguarde até que o status do banco de dados de destino se transforme em ACTIVE, o que significa que o banco de dados de destino está totalmente registrado. Em seguida, revise as informações e opções fornecidas na página.
 
-     • Você pode exibir/editar o nome e a descrição do banco de dados de destino.
+     `• Você pode exibir/editar o nome e a descrição do banco de dados de destino.`
 
-     • Você pode exibir o Oracle Cloud Identifier (OCID), quando o banco de dados de destino foi registrado, o nome do compartimento para onde o banco de dados de destino foi registrado, o tipo de banco de dados (Banco de Dados Autônomo) e o protocolo de conexão (TLS). As informações variam dependendo  do tipo de  banco de dados de destino.
+     `• Você pode exibir o Oracle Cloud Identifier (OCID), quando o banco de dados de destino foi registrado, o nome do compartimento para onde o banco de dados de destino foi registrado, o tipo de banco de dados (Banco de Dados Autônomo) e o protocolo de conexão (TLS). As informações variam dependendo  do tipo de  banco de dados de destino.`
 
-     • Você tem opções para editar os detalhes da conexão (alterar o protocolo de conexão), mover o registro do banco de dados de destino para outro compartimento, cancelar o registro do banco de dados de destino e adicionar tags.
+     `• Você tem opções para editar os detalhes da conexão (alterar o protocolo de conexão), mover o registro do banco de dados de destino para outro compartimento, cancelar o registro do banco de dados de destino e adicionar tags.`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/deb2d4f4-492b-41b4-b810-5f2c7a4f02ee)
@@ -347,11 +354,11 @@ _Tarefa 4: Explorar a Central de Segurança_
 
 2.  Em Central de Segurança à esquerda, clique em Painel e revise o painel. Role para baixo para ver todos os gráficos. Verifique se o compartimento está selecionado em Escopo da lista. Opcionalmente, você pode desmarcar Incluir compartimentos filho para que os dados no painel reflitam apenas os bancos de dados de destino em seu compartimento.
 
-     • Na Central de Segurança, você pode acessar todos os recursos do Oracle Data Safe, incluindo o painel, a Avaliação de Segurança, a Avaliação do Usuário, a Descoberta de Dados, o Mascaramento de Dados, a Auditoria de Atividades e os Alertas.
+`     • Na Central de Segurança, você pode acessar todos os recursos do Oracle Data Safe, incluindo o painel, a Avaliação de Segurança, a Avaliação do Usuário, a Descoberta de Dados, o Mascaramento de Dados, a Auditoria de Atividades e os Alertas.`
 
-     • Quando você registra um banco de dados de destino, o Oracle Data Safe cria automaticamente uma avaliação de segurança e uma avaliação do usuário para você. É por isso que os gráficos Avaliação de Segurança, Avaliação do Usuário, Uso de Recursos e Resumo de Operações no painel já têm dados.
+     `• Quando você registra um banco de dados de destino, o Oracle Data Safe cria automaticamente uma avaliação de segurança e uma avaliação do usuário para você. É por isso que os gráficos Avaliação de Segurança, Avaliação do Usuário, Uso de Recursos e Resumo de Operações no painel já têm dados.`
 
-     • Durante o registro, o Oracle Data Safe também detecta trilhas de auditoria no banco de dados de destino. É por isso que o gráfico Trilhas de auditoria  no painel mostra uma trilha de auditoria com o status Em transição para seu banco de dados autônomo. Posteriormente, você inicia essa trilha de auditoria para coletar dados de auditoria no Oracle Data Safe.
+     `• Durante o registro, o Oracle Data Safe também detecta trilhas de auditoria no banco de dados de destino. É por isso que o gráfico Trilhas de auditoria  no painel mostra uma trilha de auditoria com o status Em transição para seu banco de dados autônomo. Posteriormente, você inicia essa trilha de auditoria para coletar dados de auditoria no Oracle Data Safe.`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/1b501ac8-9f95-408d-b7ac-564c5fc3a7fc)
@@ -382,33 +389,33 @@ Objetivos
 
 Neste laboratório, você irá:
 
-     • Revise as configurações globais do Oracle Data Safe
+`     • Revise as configurações globais do Oracle Data Safe`
 
-     • Revisar o perfil de auditoria do banco de dados de destino
+     `• Revisar o perfil de auditoria do banco de dados de destino`
 
-     • Revise a política de auditoria do banco de dados de destino
+     `• Revise a política de auditoria do banco de dados de destino`
 
-     • Revise a(s) pista(s) de auditoria do banco de dados de destino
+     `• Revise a(s) pista(s) de auditoria do banco de dados de destino`
 
-     • Exibir a quantidade de registros de auditoria disponíveis no banco de dados de destino para a(s) pista(s) de auditoria descoberta(s)
+     `• Exibir a quantidade de registros de auditoria disponíveis no banco de dados de destino para a(s) pista(s) de auditoria descoberta(s)`
 
-     • Iniciar coleta de dados  de auditoria
+     `• Iniciar coleta de dados  de auditoria`
 
-     • Revise o  painel Auditoria de atividades
+     `• Revise o  painel Auditoria de atividades`
 
-     • Provisionar políticas de auditoria no banco de dados de destino
+     `• Provisionar políticas de auditoria no banco de dados de destino`
 
-     • Analisar os eventos de auditoria do banco de dados de destino
+     `• Analisar os eventos de auditoria do banco de dados de destino`
 
-     • Exibir o relatório Todas as  atividades
+     `• Exibir o relatório Todas as  atividades`
 
-     • Criar um  relatório de auditoria personalizado
+     `• Criar um  relatório de auditoria personalizado`
 
-     • Gerar e baixar um relatório de auditoria personalizado como PDF
+     `• Gerar e baixar um relatório de auditoria personalizado como PDF`
 
-     • Exibir o histórico do relatório de auditoria 
+     `• Exibir o histórico do relatório de auditoria `
 
-     • Agende seu relatório de auditoria personalizado
+     `• Agende seu relatório de auditoria personalizado`
 
 
 T_arefa 1: Revisar as configurações globais do Oracle Data Safe_
@@ -419,11 +426,11 @@ T_arefa 1: Revisar as configurações globais do Oracle Data Safe_
 
 3.  Revise as configurações globais.
 
-     • Cada serviço regional do Oracle Data Safe em uma locação tem configurações globais para uso pago, período de retenção on-line e período de retenção de arquivamento.
+`     • Cada serviço regional do Oracle Data Safe em uma locação tem configurações globais para uso pago, período de retenção on-line e período de retenção de arquivamento.`
 
-     • As configurações globais são aplicadas a todos os bancos de dados de destino, a menos que seus perfis de auditoria os substituam.
+     `• As configurações globais são aplicadas a todos os bancos de dados de destino, a menos que seus perfis de auditoria os substituam.`
 
-     • Por padrão, o uso pago é habilitado para todos os bancos de dados de destino, o período de retenção online é definido como o valor máximo de 12 meses e o período de retenção de arquivamento é definido como o valor mínimo de 0 meses. Observe que você não pode habilitar o uso pago para uma conta de avaliação gratuita.
+     `• Por padrão, o uso pago é habilitado para todos os bancos de dados de destino, o período de retenção online é definido como o valor máximo de 12 meses e o período de retenção de arquivamento é definido como o valor mínimo de 0 meses. Observe que você não pode habilitar o uso pago para uma conta de avaliação gratuita.`
 
 
 
@@ -450,9 +457,9 @@ _Tarefa 2: Revisar o perfil de auditoria do banco de dados de destino_
 
 6.  Revise os detalhes no perfil de auditoria.
 
-     • Há configurações padrão para uso pago, período de retenção online e período de retenção offline.
+ `    • Há configurações padrão para uso pago, período de retenção online e período de retenção offline.`
 
-     • Todas as configurações iniciais do perfil de auditoria do banco de dados de destino são herdadas das configurações globais do Oracle Data Safe, mas você pode modificá-las aqui conforme necessário.
+     `• Todas as configurações iniciais do perfil de auditoria do banco de dados de destino são herdadas das configurações globais do Oracle Data Safe, mas você pode modificá-las aqui conforme necessário.`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/881db2db-5b70-41ad-889a-ab7e825ae694)
@@ -483,9 +490,9 @@ _Tarefa 3: Revisar a(s) pista(s) de auditoria do banco de dados de destino_
 
 6.  Clique no nome do banco de dados de destino para exibir mais detalhes na página Detalhes da Política de Auditoria. Role para baixo e revise a lista de políticas de auditoria disponíveis para o banco de dados de destino.
 
-     • Um círculo cinza significa que a política de auditoria ainda não está provisionada no banco de dados de destino. Um  círculo verde significa que a política de auditoria é provisionada.
+  `   • Um círculo cinza significa que a política de auditoria ainda não está provisionada no banco de dados de destino. Um  círculo verde significa que a política de auditoria é provisionada.`
 
-     • Você pode optar por provisionar e habilitar qualquer número de políticas de auditoria no banco de dados de destino e definir filtros em usuários e funções.
+     `• Você pode optar por provisionar e habilitar qualquer número de políticas de auditoria no banco de dados de destino e definir filtros em usuários e funções.`
 
 
 
@@ -521,11 +528,11 @@ _Tarefa 5: Exibir a quantidade de registros de auditoria disponíveis no banco d
 
 10.  Na coluna Disponível no Banco de Dados de Destino, exiba o número de registros de auditoria do UNIFIED_AUDIT_TRAIL.
 
-     • No nosso caso, o número de registros no UNIFIED_AUDIT_TRAIL é pequeno porque o banco de dados de destino acabou de ser provisionado. Para um banco de dados de destino mais antigo, no entanto, provavelmente há um grande número de registros de auditoria.
+`     • No nosso caso, o número de registros no UNIFIED_AUDIT_TRAIL é pequeno porque o banco de dados de destino acabou de ser provisionado. Para um banco de dados de destino mais antigo, no entanto, provavelmente há um grande número de registros de auditoria.`
 
-     • O Oracle Data Safe divide os números por mês. Esses valores ajudam você a decidir sobre uma data de início para a trilha de auditoria do Oracle Data Safe.
+     `• O Oracle Data Safe divide os números por mês. Esses valores ajudam você a decidir sobre uma data de início para a trilha de auditoria do Oracle Data Safe.`
 
-     • Não se preocupe se o número de registros de auditoria em seu sistema for diferente do mostrado abaixo.
+     `• Não se preocupe se o número de registros de auditoria em seu sistema for diferente do mostrado abaixo.`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/61e33c26-7044-45a8-a46d-58bfce6248a6)
@@ -569,11 +576,11 @@ _Tarefa 7: Revisar o painel Auditoria de atividades_
 
 4.  Revise os gráficos.
 
-     • O gráfico Atividade de Login com Falha mostra o número de logons com falha no banco de dados de destino na última semana. Você pode ou não ter nenhum logon com falha, dependendo de como você interagiu em Ações de Banco de Dados até agora.
+`     • O gráfico Atividade de Login com Falha mostra o número de logons com falha no banco de dados de destino na última semana. Você pode ou não ter nenhum logon com falha, dependendo de como você interagiu em Ações de Banco de Dados até agora.`
 
-     • O gráfico Atividade do administrador mostra o número de alterações de esquema de banco de dados  , logons, alterações de configuração de auditoria e alterações de direitos no banco de dados de destino na última semana.
+     `• O gráfico Atividade do administrador mostra o número de alterações de esquema de banco de dados  , logons, alterações de configuração de auditoria e alterações de direitos no banco de dados de destino na última semana.`
 
-     • O gráfico Todas as atividades mostra a contagem total de eventos de auditoria no banco de dados de destino para o período de tempo especificado
+     `• O gráfico Todas as atividades mostra a contagem total de eventos de auditoria no banco de dados de destino para o período de tempo especificado`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/78d0a5b6-fbe9-4385-9ad6-2b7e33faf5ba)
@@ -607,13 +614,13 @@ _Tarefa 8: Provisionar políticas de auditoria_
 
 5.	Observe que as seguintes diretivas de auditoria personalizadas são provisionadas no banco de dados de destino, mas ainda não estão habilitadas:
 
-     • APP_USER_NOT_APP_SERVER
+`     • APP_USER_NOT_APP_SERVER`
 
-     • ADB_OPERATOR_AUDIT
+     `• ADB_OPERATOR_AUDIT`
 
-     • EMPSEARCH_SELECT_USAGE_BY_PETE
+     `• EMPSEARCH_SELECT_USAGE_BY_PETE`
 
-     • EMP_RECORD_CHANGES
+     `• EMP_RECORD_CHANGES`
 
 6.  Clique em Atualizar e provisionar. O painel Provisionar políticas de auditoria é exibido.
 
@@ -660,14 +667,14 @@ O painel é atualizado automaticamente para incluir estatísticas de eventos de 
 
 4.  Na página Alterações de esquema por administrador, examine o seguinte:
 
-     • Os filtros definidos na parte superior da página. Há dois filtros definidos em Tempo de Operação, definindo o período de tempo da última semana. 
-Há um filtro definido na ID de destino, definindo o banco de dados de destino para seu banco de dados.
+  `   • Os filtros definidos na parte superior da página. Há dois filtros definidos em Tempo de Operação, definindo o período de tempo da última semana. `
+`Há um filtro definido na ID de destino, definindo o banco de dados de destino para seu banco de dados.`
 
-     • O número total de destinos, usuários de banco de dados, hosts de cliente, instruções CREATE,  instruções ALTER e instruções DROP 
+     `• O número total de destinos, usuários de banco de dados, hosts de cliente, instruções CREATE,  instruções ALTER e instruções DROP `
 
-     • O número total  de eventos
+     `• O número total  de eventos`
 
-     • Os  eventos de auditoria individuais 
+     `• Os  eventos de auditoria individuais `
 
 
 5.  Clique na seta para baixo no final de qualquer linha na tabela de eventos para ver mais detalhes sobre o evento. Quando você clica na seta para baixo, ela muda para uma seta para cima.
@@ -696,25 +703,25 @@ Por padrão, o relatório Todas as atividades mostra eventos de auditoria da úl
 
 1.  Em Recursos Relacionados, clique em Relatórios de Auditoria. O Oracle Data Safe possui os seguintes relatórios de auditoria predefinidos:
 
-     • Todas as atividades
+  `   • Todas as atividades`
 
-     • Atividade Administrativa
+     `• Atividade Administrativa`
 
-     • Alterações de usuário/direitos
+     `• Alterações de usuário/direitos`
 
-     • Alterações na política de auditoria
+     `• Alterações na política de auditoria`
 
-     • Atividade de Login
+     `• Atividade de Login`
 
-     • Acesso aos dados
+     `• Acesso aos dados`
 
-     • Modificação de dados
+     `• Modificação de dados`
 
-     • Alterações no esquema do banco de dados
+     `• Alterações no esquema do banco de dados`
 
-     • Atividade segura de dados
+     `• Atividade segura de dados`
 
-     • Atividade do Database Vault
+     `• Atividade do Database Vault`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/62494a19-5d75-44ba-90f3-20b8bc0d5a1f)
@@ -725,14 +732,15 @@ Por padrão, o relatório Todas as atividades mostra eventos de auditoria da úl
 
 3.Clique no relatório Todas as atividades para exibi-lo.
 
-4.	Exiba os filtros definidos no relatório.
-o	Por padrão, o relatório é filtrado para mostrar eventos de auditoria da última semana para todos os bancos de dados de destino no(s) compartimento(s) selecionado(s).
-o	Você pode criar filtros adicionais conforme necessário.
+4.	Exiba os filtros definidos no relatório
+
+     • Por padrão, o relatório é filtrado para mostrar eventos de auditoria da última semana para todos os bancos de dados de destino no(s) compartimento(s) selecionado(s).
+     • Você pode criar filtros adicionais conforme necessário.
 
 5.	Veja os totais no relatório.
 
-o	Você pode clicar em Destinos, Usuários de Banco de Dados e Hosts de Cliente para exibir a lista de destinos, usuários de banco de dados e hosts de cliente, respectivamente.   
-o	Se você clicar em DMLs, Alterações de privilégio, DDLs, Alterações de usuário/direito, Falhas de login, Êxitos de logon ou  Total de eventos     , a tabela de eventos de auditoria será filtrada adequadamente. 
+`     • Você pode clicar em Destinos, Usuários de Banco de Dados e Hosts de Cliente para exibir a lista de destinos, usuários de banco de dados e hosts de cliente, respectivamente.   `
+     `• Se você clicar em DMLs, Alterações de privilégio, DDLs, Alterações de usuário/direito, Falhas de login, Êxitos de logon ou  Total de eventos     , a tabela de eventos de auditoria será filtrada adequadamente. `
 
 6.	Role para baixo e exiba os eventos de auditoria individuais.
 
@@ -748,8 +756,10 @@ _Tarefa 11: Criar um relatório de auditoria personalizado_
 
 
 1.	Na parte superior do relatório Todas as atividades, adicione os dois filtros a seguir. Para adicionar um filtro, clique em + Outro Filtro. Quando terminar de definir os parâmetros de filtro, clique em Aplicar.
-o	 Destino = seu-nome-do-banco de dados de destino
-o	 Proprietário do objeto  = HCM1
+
+ `    • Destino = seu-nome-do-banco de dados de destino`
+
+     `• Proprietário do objeto  = HCM1`
 
 
 2.	Clique em Gerenciar colunas. No  painel Gerenciar colunas,  selecione as colunas Destino, Usuário do banco de dados, Evento, Objeto, Tempo de operação e Políticas de auditoria unificadas.   Clique em Aplicar alterações.
@@ -759,9 +769,9 @@ A tabela exibe as colunas selecionadas. Observe também que os totais também s�
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/a777c6c5-e8cc-40b2-a4f4-09838dd9d1e0)
 
 
-3.	Clique em Criar Relatório Personalizado. A caixa de diálogo Criar Relatório Personalizado é exibida.
+3. Clique em Criar Relatório Personalizado. A caixa de diálogo Criar Relatório Personalizado é exibida.
 
-4.	Digite o nome de exibição All Activity Report no esquema: HCM1 no destino your-target-database-name. Insira uma descrição opcional. Selecione seu compartimento, se necessário. Clique em Criar Relatório Personalizado e aguarde até que o relatório seja gerado.
+4. Digite o nome de exibição All Activity Report no esquema: HCM1 no destino your-target-database-name. Insira uma descrição opcional. Selecione seu compartimento, se necessário. Clique em Criar Relatório Personalizado e aguarde até que o relatório seja gerado.
 
 
 
@@ -769,9 +779,11 @@ A tabela exibe as colunas selecionadas. Observe também que os totais também s�
 
 
 
-5.	Na  caixa de diálogo Criar Relatório Personalizado, clique no link clique aqui para navegar até o relatório personalizado.
-o	Se você precisar modificar seu relatório personalizado, clique em Salvar Relatório para salvar as alterações.
-o	Para exibir seu relatório personalizado no futuro, em Recursos Relacionados para Auditoria de Atividades, clique em Relatórios de Auditoria. 
+5. Na  caixa de diálogo Criar Relatório Personalizado, clique no link clique aqui para navegar até o relatório personalizado.
+
+`• Se você precisar modificar seu relatório personalizado, clique em Salvar Relatório para salvar as alterações.`
+
+`• Para exibir seu relatório personalizado no futuro, em Recursos Relacionados para Auditoria de Atividades, clique em Relatórios de Auditoria. `
 
 
 Clique na  guia Relatórios Personalizados e clique no nome do relatório de auditoria personalizado.
