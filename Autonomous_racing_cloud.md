@@ -392,33 +392,33 @@ Objetivos
 
 Neste laboratório, você irá:
 
-      • Revise as configurações globais do Oracle Data Safe
+• Revise as configurações globais do Oracle Data Safe
 
-      • Revisar o perfil de auditoria do banco de dados de destino
+• Revisar o perfil de auditoria do banco de dados de destino
 
-      • Revise a política de auditoria do banco de dados de destino
+• Revise a política de auditoria do banco de dados de destino
 
-      • Revise a(s) pista(s) de auditoria do banco de dados de destino
+• Revise a(s) pista(s) de auditoria do banco de dados de destino
 
-      • Exibir a quantidade de registros de auditoria disponíveis no banco de dados de destino para a(s) pista(s) de auditoria descoberta(s)
+• Exibir a quantidade de registros de auditoria disponíveis no banco de dados de destino para a(s) pista(s) de auditoria descoberta(s)
 
-      • Iniciar coleta de dados  de auditoria
+• Iniciar coleta de dados  de auditoria
 
-      • Revise o  painel Auditoria de atividades
+• Revise o  painel Auditoria de atividades
 
-      • Provisionar políticas de auditoria no banco de dados de destino
+• Provisionar políticas de auditoria no banco de dados de destino
 
-      • Analisar os eventos de auditoria do banco de dados de destino
+• Analisar os eventos de auditoria do banco de dados de destino
 
-      • Exibir o relatório Todas as  atividades
+• Exibir o relatório Todas as  atividades
 
-      • Criar um  relatório de auditoria personalizado
+• Criar um  relatório de auditoria personalizado
 
-      • Gerar e baixar um relatório de auditoria personalizado como PDF
+• Gerar e baixar um relatório de auditoria personalizado como PDF
 
-      • Exibir o histórico do relatório de auditoria
+• Exibir o histórico do relatório de auditoria
 
-      • Agende seu relatório de auditoria personalizado
+• Agende seu relatório de auditoria personalizado
 
 
 T_arefa 1: Revisar as configurações globais do Oracle Data Safe_
