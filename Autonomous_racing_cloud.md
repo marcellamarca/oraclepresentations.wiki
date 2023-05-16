@@ -57,36 +57,36 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 
 5.  Na página Criar Banco de Dados Autônomo, forneça informações básicas para seu banco de dados:
 
-     • Compartimento - _AutonomousRace_
+`     • Compartimento - _AutonomousRace_`
 
-     • Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.
+     `• Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.`
 
-     • _Nome do banco de dados - [Insira um nome de banco de dados. É importante usar apenas letras e números, começando com uma letra. O comprimento máximo é de 14 caracteres. Não há suporte para sublinhados_.]
+     `• _Nome do banco de dados - [Insira um nome de banco de dados. É importante usar apenas letras e números, começando com uma letra. O comprimento máximo é de 14 caracteres. Não há suporte para sublinhados_.]`
 
-     • Tipo de carga de trabalho - Selecione Processamento de transações.
+     `• Tipo de carga de trabalho - Selecione Processamento de transações.`
   
-     • Tipo de implantação - Deixe a opção Infraestrutura compartilhada selecionada.  
+     `• Tipo de implantação - Deixe a opção Infraestrutura compartilhada selecionada.  `
 
-     • Sempre Livre - Selecione esta opção movendo o controle deslizante para a direita.
+     `• Sempre Livre - Selecione esta opção movendo o controle deslizante para a direita.`
 
-     • Versão do banco de dados - _Deixe 19c selecionado_.
+     `• Versão do banco de dados - _Deixe 19c selecionado_.`
  
-     • Contagem de OCPU - _Você obtém 1 OCPU_.
+     `• Contagem de OCPU - _Você obtém 1 OCPU_.`
   
-     • Armazenamento - _Você obtém 0,02 TB de armazenamento._  
+     `• Armazenamento - _Você obtém 0,02 TB de armazenamento._  `
 
-     • Senha e Confirmar Senha -  
+     `• Senha e Confirmar Senha -  `
 
-Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").
+`Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").`
 
 
-   • OCPU Autoscaling: _Desmarque_
+  ` • OCPU Autoscaling: _Desmarque_`
 
-   • Storage Autoscaling: _Desmarque_
+   `• Storage Autoscaling: _Desmarque_`
 
-   • Tipo de acesso - _Deixe o acesso seguro de qualquer lugar selecionado_
+   `• Tipo de acesso - _Deixe o acesso seguro de qualquer lugar selecionado_`
 
-   • Tipo de Licença - _Deixar Licença incluída selecionada_.
+   `• Tipo de Licença - _Deixar Licença incluída selecionada_.`
 
 
 6.  Clique em Criar Banco de Dados Autônomo. A página Detalhes do Banco de Dados Autônomo é exibida.
@@ -109,15 +109,15 @@ As Ações de Banco de Dados fornecem uma maneira de executar comandos SQL no ba
 
 1.  Na parte superior da página de detalhes do Banco de Dados Autônomo, clique em Ações do Banco de Dados. Uma nova guia do navegador é aberta chamada Oracle Database Actions with Database Actions | Barra inicial exibida na parte superior da página.
 
-     • Se esta página não for exibida, verifique se as janelas pop-up são permitidas no navegador.
+    ` • Se esta página não for exibida, verifique se as janelas pop-up são permitidas no navegador.`
 
-     • Mantenha esta aba aberta durante todo o workshop. Se a sessão expirar, você sempre poderá entrar novamente.
+     `• Mantenha esta aba aberta durante todo o workshop. Se a sessão expirar, você sempre poderá entrar novamente.`
 
 2.  Se você for solicitado a entrar no banco de dados de destino, entre como o usuário ADMIN.
 
-     • Se um administrador de locação forneceu um Banco de Dados Autônomo, obtenha a senha do administrador de locação.
+   `  • Se um administrador de locação forneceu um Banco de Dados Autônomo, obtenha a senha do administrador de locação.`
 
-     • Se você estiver usando um ambiente fornecido pela Oracle, digite a senha ADMIN que lhe foi fornecida.
+     `• Se você estiver usando um ambiente fornecido pela Oracle, digite a senha ADMIN que lhe foi fornecida.`
 
 3.  Na seção Desenvolvimento, clique em SQL.
 
@@ -125,11 +125,11 @@ As Ações de Banco de Dados fornecem uma maneira de executar comandos SQL no ba
 
 5.  Revise a interface. Aqui estão as maneiras de usar as Ações de Banco de Dados durante o workshop:
 
-     • No painel Navegador à esquerda, selecione tabelas do esquema HCM1 no banco de dados de destino.
+`     • No painel Navegador à esquerda, selecione tabelas do esquema HCM1 no banco de dados de destino.`
 
-     • Na planilha à direita, você executa comandos e scripts SQL.
+     `• Na planilha à direita, você executa comandos e scripts SQL.`
 
-     • Nas guias Resultado da Consulta e Saída do Script na parte inferior da página, você revisa os resultados da consulta e a saída gerada a partir da execução de scripts. 
+     `• Nas guias Resultado da Consulta e Saída do Script na parte inferior da página, você revisa os resultados da consulta e a saída gerada a partir da execução de scripts. `
 
 
 
@@ -154,9 +154,9 @@ selecione null como "End of script" de dual;
 
 3.  Na barra de ferramentas, clique no botão Executar script  e aguarde até que o script termine de ser executado. Não se preocupe se vir algumas mensagens de erro no  separador Saída de Script. Eles são esperados na primeira vez que você executar o script.
 
-     • O script leva alguns minutos para ser executado.
-     •	No canto inferior esquerdo, a roda dentada pode permanecer parada por cerca de um minuto e, em seguida, gira à medida que o script é processado. A saída do script é exibida após a conclusão da execução do script.
-     • O script termina com a mensagem END OF SCRIPT.
+`     • O script leva alguns minutos para ser executado.`
+     `•	No canto inferior esquerdo, a roda dentada pode permanecer parada por cerca de um minuto e, em seguida, gira à medida que o script é processado. A saída do script é exibida após a conclusão da execução do script.`
+     `• O script termina com a mensagem END OF SCRIPT.`
 
 
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/dd9e6323-dbc0-401f-8ed1-3516d58b6bbd)
