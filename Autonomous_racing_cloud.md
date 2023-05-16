@@ -75,9 +75,9 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
   
      • Armazenamento - _Você obtém 0,02 TB de armazenamento._
 
-     `• Senha e Confirmar Senha -  `
+     • Senha e Confirmar Senha -  
 
-`Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").`
+Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A senha deve ter entre 12 e 30 caracteres e incluir pelo menos uma letra maiúscula, uma letra minúscula e um caractere numérico. Ele não pode conter seu nome de usuário ou o caractere de aspas duplas (").
 
 
   ` • OCPU Autoscaling: _Desmarque_`
