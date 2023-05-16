@@ -24,7 +24,7 @@ _Tarefa 2: Criar um compartimento_
 
 Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and Access Management (IAM). A partir daqui, nos referimos a esse compartimento como "seu compartimento". Se você tiver um compartimento existente em sua locação que possa usar, poderá ignorar essa tarefa.
 
-1.  No menu de navegação, selecione Identidade e Segurança e, em seguida, Compartimentos. A página Compartimentos no IAM é exibida.
+1.  No menu de navegação, selecione Identidade e Segurança e, em seguida, Compartimentos. A página Compartimentos no IAM é exibida.``
 
 2.  Clique em Criar compartimento. A caixa de diálogo Criar compartimento é exibida.
 
@@ -57,23 +57,23 @@ Nota: Se você planeja usar um banco de dados ATP existente em sua locação ou 
 
 5.  Na página Criar Banco de Dados Autônomo, forneça informações básicas para seu banco de dados:
 
-`     • Compartimento - _AutonomousRace_`
+   • Compartimento - _AutonomousRace_
 
-     `• Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.`
+     • Nome para exibição - Insira um nome memorável para o banco de dados para fins de exibição.
 
-     `• _Nome do banco de dados - [Insira um nome de banco de dados. É importante usar apenas letras e números, começando com uma letra. O comprimento máximo é de 14 caracteres. Não há suporte para sublinhados_.]`
+     • _Nome do banco de dados - [Insira um nome de banco de dados. É importante usar apenas letras e números, começando com uma letra. O comprimento máximo é de 14 caracteres. Não há suporte para sublinhados_.]
 
-     `• Tipo de carga de trabalho - Selecione Processamento de transações.`
+     • Tipo de carga de trabalho - Selecione Processamento de transações.
   
-     `• Tipo de implantação - Deixe a opção Infraestrutura compartilhada selecionada.  `
+     • Tipo de implantação - Deixe a opção Infraestrutura compartilhada selecionada. 
 
-     `• Sempre Livre - Selecione esta opção movendo o controle deslizante para a direita.`
+     • Sempre Livre - Selecione esta opção movendo o controle deslizante para a direita.
 
-     `• Versão do banco de dados - _Deixe 19c selecionado_.`
+     • Versão do banco de dados - _Deixe 19c selecionado_.
  
-     `• Contagem de OCPU - _Você obtém 1 OCPU_.`
+     • Contagem de OCPU - _Você obtém 1 OCPU_.
   
-     `• Armazenamento - _Você obtém 0,02 TB de armazenamento._  `
+     • Armazenamento - _Você obtém 0,02 TB de armazenamento._
 
      `• Senha e Confirmar Senha -  `
 
