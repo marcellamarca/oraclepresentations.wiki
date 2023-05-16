@@ -24,7 +24,7 @@ _Tarefa 2: Criar um compartimento_
 
 Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and Access Management (IAM). A partir daqui, nos referimos a esse compartimento como "seu compartimento". Se você tiver um compartimento existente em sua locação que possa usar, poderá ignorar essa tarefa.
 
-1.  No menu de navegação, selecione Identidade e Segurança e, em seguida, Compartimentos. A página Compartimentos no IAM é exibida.``
+1.  No menu de navegação, selecione Identidade e Segurança e, em seguida, Compartimentos. A página Compartimentos no IAM é exibida.
 
 2.  Clique em Criar compartimento. A caixa de diálogo Criar compartimento é exibida.
 
