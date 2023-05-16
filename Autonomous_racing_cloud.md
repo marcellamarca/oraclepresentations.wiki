@@ -3,7 +3,7 @@
 
 LAP 1 (PREPARE SEU AMBIENTE)
 
-Crie Uma VCN com subnet pública e privada antes de provisionar seu banco autonomous (Pode ser feito usando o wizard do OCI)
+Crie Uma VCN com subnet pública e privada antes de provisionar seu banco autonomous (USE wizard do OCI)
 
 <img width="698" alt="image" src="https://github.com/marcellamarca/oraclepresentations/assets/115809719/bfac23ca-b8a6-4f7f-b8c8-1503bd4b9f4a">
 
