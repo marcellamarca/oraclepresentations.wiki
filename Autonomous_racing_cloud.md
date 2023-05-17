@@ -819,7 +819,7 @@ _Tarefa 12: Gerar e baixar um relatório de auditoria personalizado como PDF_
 _Tarefa 13: Terminar a Corrida (Enviar E-mail com o Relatório)_
 
 
-Oficial de Corrida: [marcelo.m.santos@oracle.com](mailto:marcelo.m.santos@oracle.com)
+Oficial de Corrida: [marcel.lamarca@oracle.com]
 
 Subject: {EMPRESA} Corrida Autônoma
 
