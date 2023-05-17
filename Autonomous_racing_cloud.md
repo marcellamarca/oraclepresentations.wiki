@@ -3,28 +3,6 @@
 
 LAP 1 (PREPARE SEU AMBIENTE)
 
-Crie Uma VCN com subnet pública e privada antes de provisionar seu banco autonomous (USE wizard do OCI)
-
-<img width="698" alt="image" src="https://github.com/marcellamarca/oraclepresentations/assets/115809719/bfac23ca-b8a6-4f7f-b8c8-1503bd4b9f4a">
-
-
-
-
-_Tarefa 1: Habilite o Oracle Data Safe em uma região do seu Tenancy_
-
-
-
-
-Habilite o Oracle Data Safe em uma região de sua locação. Se o Oracle Data Safe já estiver habilitado na região desejada de sua locação ou se você estiver trabalhando em um ambiente fornecido pela Oracle, você poderá ignorar essa tarefa.
-
-
-1.  Na barra de ferramentas do Oracle Cloud Infrastructure à direita, selecione a região da locação na qual você deseja habilitar o Oracle Data Safe. Normalmente, você deixa sua região de origem selecionada, por exemplo, Leste dos EUA (Ashburn).
-
-2.  No menu de navegação, selecione Banco de Dados Oracle e, em seguida, Data Safe. A página Visão geral é exibida.
-
-
-3.  Clique em Ativar Segurança de Dados e aguarde alguns minutos para que o serviço seja habilitado. Quando ele está habilitado, uma mensagem de confirmação é exibida no canto superior direito.
-
 
 
 _Tarefa 2: Criar um compartimento_
