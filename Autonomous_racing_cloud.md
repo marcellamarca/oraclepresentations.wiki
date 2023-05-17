@@ -5,7 +5,7 @@ LAP 1 (PREPARE SEU AMBIENTE)
 
 
 
-_Tarefa 2: Criar um compartimento_
+_Tarefa 1: Criar um compartimento_
 
 
 
@@ -25,7 +25,7 @@ Crie um compartimento para si mesmo no Oracle Cloud Infrastructure Identity and 
 
 
 
-_Tarefa 3: Provisionar um banco de dados Autonomous - ATP_
+_Tarefa 2: Provisionar um banco de dados Autonomous - ATP_
 
 
 Crie um banco de dados ATP (Processamento Autônomo de Transações) em seu compartimento. Antes de prosseguir, certifique-se de que você tenha cota suficiente em sua locação para criar um Banco de Dados Autônomo (Sempre Livre).
@@ -87,7 +87,7 @@ Aguarde até que AVAILABLE seja exibido abaixo do ícone ATP grande.
 ![image](https://github.com/marcellamarca/oraclepresentations/assets/115809719/c69aef41-0710-43c0-872e-2687d66da219)
 
 
-_Tarefa 4: Menu Ações do Oracle Database_
+_Tarefa 3: Menu Ações do Oracle Database_
 
 
 As Ações de Banco de Dados fornecem uma maneira de executar comandos SQL no banco de dados de destino. As instruções passo a passo para acessar as Ações do Banco de Dados são abordadas aqui. Os laboratórios simplesmente dizem para "acessar a planilha SQL em Ações de Banco de Dados". Você sempre pode consultar essas etapas para obter ajuda, se necessário.
@@ -124,7 +124,7 @@ As Ações de Banco de Dados fornecem uma maneira de executar comandos SQL no ba
 
 
 
-_Tarefa 5: Carregar dados de exemplo no banco de dados_
+_Tarefa 4: Carregar dados de exemplo no banco de dados_
 
 
 Como usuário ADMIN no banco de dados, execute o script SQL load-data-safe-sample-data_admin.sql para carregar dados de exemplo no banco de dados  . Esse script cria várias tabelas com dados de exemplo que você pode usar 
