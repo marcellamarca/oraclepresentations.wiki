@@ -74,6 +74,13 @@ Especifique uma senha para o usuário do   banco de dados ADMIN e anote-a. A sen
 
    • Tipo de Licença - _Deixar Licença incluída selecionada_.
 
+   • Em Choose network access selecione - Secure access from everywhere
+
+
+<img width="587" alt="image" src="https://github.com/marcellamarca/oraclepresentations/assets/115809719/82408411-4824-4da9-b5b4-e62da4fb2d86">
+
+   
+
 
 6.  Clique em Criar Banco de Dados Autônomo. A página Detalhes do Banco de Dados Autônomo é exibida.
 
